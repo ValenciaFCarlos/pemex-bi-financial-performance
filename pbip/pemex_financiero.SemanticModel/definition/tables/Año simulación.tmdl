@@ -1,0 +1,18 @@
+/// Selector de la simulación (página 10): solo 2025 y 2026 ene-sep (PRELIMINAR). Tabla desconectada.
+table 'Año simulación'
+	lineageTag: 91426844-b9ec-4083-8974-107214fddab4
+
+	column 'Año simulación'
+		dataType: string
+		lineageTag: ecc5e182-af8a-40d3-8f64-1baf150aa5e0
+		summarizeBy: none
+		sourceColumn: [Año simulación]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Año simulación' = calculated
+		mode: import
+		source = DATATABLE ( "Año simulación", STRING, { { "2025" }, { "2026 ene-sep (PRELIM.)" } } )
+
+	annotation PBI_Id = 7dd6f850bb8a4b84a7de5861d8f1974d
+

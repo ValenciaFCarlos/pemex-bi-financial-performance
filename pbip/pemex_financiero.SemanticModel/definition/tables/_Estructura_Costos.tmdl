@@ -1,0 +1,30 @@
+/// Partes de la dona 'Estructura de costos y gastos' de 01 (tabla auxiliar de presentacion, Pemex v3).
+table _Estructura_Costos
+	lineageTag: e08df055-6438-56a0-b22d-0695528cf603
+
+	column Indicador
+		dataType: string
+		lineageTag: 453c8522-dfac-5198-ba5c-38065f2a37d9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Indicador]
+		sortByColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Orden
+		dataType: int64
+		isHidden
+		lineageTag: 3b096aeb-f17e-5c25-b1b8-7a4ceee7dee4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Orden]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Estructura_Costos = calculated
+		mode: import
+		source = DATATABLE ( "Indicador", STRING, "Orden", INTEGER, { { "Costo de ventas", 1 }, { "Distribución", 2 }, { "Administración", 3 } } )
+
+	annotation PBI_Id = a49d7e1db4705fc5b6fefc2638ebe304
+

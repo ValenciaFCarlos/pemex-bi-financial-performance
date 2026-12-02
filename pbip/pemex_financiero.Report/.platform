@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "pemex_financiero"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a68126b4-9b29-460c-98fc-abeedc18f9e8"
+  }
+}

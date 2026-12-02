@@ -1,0 +1,124 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY26SU05",
+      "reportVersionAtImport": {
+        "visual": "2.9.0",
+        "report": "3.3.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY26SU05",
+          "path": "BaseThemes/CY26SU05.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "fondo_final06362027199605791.png",
+          "path": "fondo_final06362027199605791.png",
+          "type": "Image"
+        },
+        {
+          "name": "fondo_final31792857317435186.png",
+          "path": "fondo_final31792857317435186.png",
+          "type": "Image"
+        },
+        {
+          "name": "fondo_final3577668670581574.png",
+          "path": "fondo_final3577668670581574.png",
+          "type": "Image"
+        },
+        {
+          "name": "fondo_final4685806217258772.png",
+          "path": "fondo_final4685806217258772.png",
+          "type": "Image"
+        },
+        {
+          "name": "fondo_final5051049162602032.png",
+          "path": "fondo_final5051049162602032.png",
+          "type": "Image"
+        },
+        {
+          "name": "fondo_final5187210797483524.png",
+          "path": "fondo_final5187210797483524.png",
+          "type": "Image"
+        },
+        {
+          "name": "fondo_final566175124214223.png",
+          "path": "fondo_final566175124214223.png",
+          "type": "Image"
+        },
+        {
+          "name": "fondo_final7061505666733414.png",
+          "path": "fondo_final7061505666733414.png",
+          "type": "Image"
+        },
+        {
+          "name": "fondo_final7507449527495152.png",
+          "path": "fondo_final7507449527495152.png",
+          "type": "Image"
+        },
+        {
+          "name": "fondo_final8732370359845418.png",
+          "path": "fondo_final8732370359845418.png",
+          "type": "Image"
+        },
+        {
+          "name": "portada_final6712210347983226.png",
+          "path": "portada_final6712210347983226.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

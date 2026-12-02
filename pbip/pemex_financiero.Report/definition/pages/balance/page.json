@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "balance",
+  "displayName": "05 Balance y Liquidez",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'fondo_final.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "fondo_final3577668670581574.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1F3A'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "bal_anio",
+      "target": "bal_g1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "bal_anio",
+      "target": "bal_g2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "bal_anio",
+      "target": "bal_g3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "bal_anio",
+      "target": "bal_g4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "bal_anio",
+      "target": "bal_g5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "bal_anio",
+      "target": "bal_t1",
+      "type": "NoFilter"
+    }
+  ]
+}

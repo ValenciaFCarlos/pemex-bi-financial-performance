@@ -1,0 +1,30 @@
+/// Segmentos de negocio para el tooltip de la página 02 (ventas a terceros y rendimiento de operación). Tabla desconectada.
+table TT_Segmento
+	isHidden
+	lineageTag: faf5126b-3663-4474-9ff9-5ddb2cf942a4
+
+	column Segmento
+		dataType: string
+		lineageTag: dc633b7c-60f0-4cc1-8e1b-927d93bf6cd7
+		summarizeBy: none
+		sourceColumn: [Segmento]
+		sortByColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b0c9b2ea-f5fc-43a5-9109-cc5235fa185d
+		summarizeBy: none
+		sourceColumn: [Orden]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TT_Segmento = calculated
+		mode: import
+		source = DATATABLE ( "Segmento", STRING, "Orden", INTEGER, { { "Exploración y Producción", 1 }, { "Transformación Industrial", 2 }, { "Logística", 3 }, { "Comercializadoras", 4 }, { "Deer Park", 5 }, { "Corporativo y otros", 6 }, { "Incentivo a combustibles (Gobierno Federal)", 7 } } )
+
+	annotation PBI_Id = b5d1049590644241b5724936ab065b81
+

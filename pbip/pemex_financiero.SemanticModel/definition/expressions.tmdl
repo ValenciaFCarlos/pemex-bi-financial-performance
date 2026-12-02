@@ -1,0 +1,8 @@
+/// Carpeta con los CSV del proyecto (sin barra final). Cambiala por la ruta de la carpeta datos\ de tu copia del repositorio.
+expression RutaDatos = "C:\Users\pc\Dev\portafolio\pemex-bi-financial-performance\datos" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 3c0f6d0e-6a53-4a4e-9a54-6d3d1b6c2f10
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

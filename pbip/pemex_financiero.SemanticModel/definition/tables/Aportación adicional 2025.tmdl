@@ -1,0 +1,28 @@
+/// Parametro de simulacion: aportacion adicional de capital del Gobierno Federal para 2025 (mmdp = miles de millones de pesos). Rango -400 a 400, paso 10, predeterminado 0 .
+table 'Aportación adicional 2025'
+	lineageTag: 07622e4b-6fb7-47ec-94fa-d9981bec4216
+
+	measure 'Aportación adicional 2025 Valor' = SELECTEDVALUE ( 'Aportación adicional 2025'[Aportación adicional 2025], 0 )
+		formatString: 0
+		lineageTag: 3ccdd933-99ee-42fd-89bf-ff5c80eb4669
+
+	column 'Aportación adicional 2025'
+		dataType: int64
+		formatString: 0
+		lineageTag: 482b18d1-24d7-4c88-958e-7c8060010433
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Aportación adicional 2025' = calculated
+		mode: import
+		source = GENERATESERIES ( -400, 400, 10 )
+
+	annotation PBI_Id = e71444265c2345a4941f13f067009f3f
+

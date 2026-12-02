@@ -1,0 +1,30 @@
+/// Filas de la tabla Indicadores clave de 01 (tabla auxiliar de presentacion).
+table _Indicadores_Clave
+	lineageTag: 0d146558-1359-5a6a-bbb8-7acee16dba33
+
+	column Indicador
+		dataType: string
+		lineageTag: 44d8334a-cab1-5c08-9abc-eb4ff6a6d01f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Indicador]
+		sortByColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Orden
+		dataType: int64
+		isHidden
+		lineageTag: 3d08ab86-0137-5c14-99cf-70a33ded91fb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Orden]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Indicadores_Clave = calculated
+		mode: import
+		source = DATATABLE ( "Indicador", STRING, "Orden", INTEGER, { { "Margen EBITDA", 1 }, { "Margen operativo", 2 }, { "Deuda / EBITDA", 3 }, { "Razón circulante", 4 } } )
+
+	annotation PBI_Id = f9dfbebf4f835a8e82fd816a7be48d7d
+

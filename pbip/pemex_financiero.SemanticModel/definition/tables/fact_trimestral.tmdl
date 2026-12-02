@@ -1,0 +1,107 @@
+/// Cifras trimestrales y acumuladas de Pemex 2025-2026 (anexos 1T26-3T26) en MXN completos.
+table fact_trimestral
+	lineageTag: 7352b59e-d3a9-535f-9f6d-ee8e62e8df14
+
+	/// Ano.
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d1e47a15-737d-5f60-a51f-607a68409c3e
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Trimestre 1-4.
+	column trimestre
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 87597fd5-c210-5621-a9e1-f27c077316f8
+		summarizeBy: none
+		sourceColumn: trimestre
+
+		annotation SummarizationSetBy = Automatic
+
+	/// trimestre o acumulado.
+	column tipo_periodo
+		dataType: string
+		lineageTag: 14dab2e0-6c55-55d4-a4fc-130f16535217
+		summarizeBy: none
+		sourceColumn: tipo_periodo
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clave del concepto (dim_concepto).
+	column concepto
+		dataType: string
+		isHidden
+		lineageTag: 8168db17-8f1a-57fb-83e8-4da3aca4ba7b
+		summarizeBy: none
+		sourceColumn: concepto
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Valor en pesos MXN completos.
+	column valor_mxn
+		dataType: int64
+		formatString: #,0
+		lineageTag: 4a566cd4-8d4c-5557-bc68-5abcfef56a3f
+		summarizeBy: none
+		sourceColumn: valor_mxn
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Anexo de origen.
+	column archivo
+		dataType: string
+		lineageTag: 26f981e5-93a2-5087-b4cf-0b3a538cad10
+		summarizeBy: none
+		sourceColumn: archivo
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Hoja del anexo.
+	column hoja
+		dataType: string
+		lineageTag: 45ba9f15-b0d0-52c3-8765-129f6cb7536b
+		summarizeBy: none
+		sourceColumn: hoja
+
+		annotation SummarizationSetBy = Automatic
+
+	/// si para 2026 (no dictaminado).
+	column preliminar
+		dataType: string
+		lineageTag: a0f29fd8-cbc8-5c5d-9b24-cdd9debf2f70
+		summarizeBy: none
+		sourceColumn: preliminar
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Ultimo dia del trimestre (clave hacia Dim_Calendar).
+	column Fecha
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 47212c95-b899-5e18-9bf3-b9588c309ac4
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_trimestral = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(RutaDatos & "\pemex_trimestral_2025_2026.csv"), [Delimiter = ",", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"anio", Int64.Type}, {"trimestre", Int64.Type}, {"tipo_periodo", type text}, {"concepto", type text}, {"valor_mxn", Int64.Type}, {"archivo", type text}, {"hoja", type text}, {"preliminar", type text}}, "en-US"),
+				    #"Added Fecha" = Table.AddColumn(#"Changed Type", "Fecha", each Date.EndOfQuarter(#date([anio], [trimestre] * 3, 1)), type date)
+				in
+				    #"Added Fecha"
+
+	annotation PBI_ResultType = Table
+

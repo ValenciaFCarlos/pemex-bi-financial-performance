@@ -1,0 +1,40 @@
+/// Pasos de la cascada del estado de resultados (tabla auxiliar de presentacion).
+table _Pasos_Cascada
+	lineageTag: 3939b03e-cf40-5e57-a9ff-feca347bdf44
+
+	column Paso
+		dataType: string
+		lineageTag: dba4bde4-be9c-54d4-bd80-8f459c62fac4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Paso]
+		sortByColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Etiqueta
+		dataType: string
+		lineageTag: b4fb302a-3a09-47d1-8cff-7a1c8b5db99f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Etiqueta]
+		sortByColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Orden
+		dataType: int64
+		isHidden
+		lineageTag: 903cd49e-201f-5447-8b52-32970d17a5e0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Orden]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Pasos_Cascada = calculated
+		mode: import
+		source = DATATABLE ( "Paso", STRING, "Etiqueta", STRING, "Orden", INTEGER, { { "Ingresos", "Ingresos", 1 }, { "Costo y deterioro", "Costo y deter.", 2 }, { "Distribución", "Distribución", 3 }, { "Administración", "Administración", 4 }, { "Otros oper. (neto)", "Otros oper.", 5 }, { "Costo financiero", "Costo financ.", 6 }, { "Pérdida cambiaria", "Pérd. cambiaria", 7 }, { "Derechos y otros (neto)", "Derechos y otros", 8 } } )
+
+	annotation PBI_Id = df2fe15250265bcf855d98068ee08b0f
+

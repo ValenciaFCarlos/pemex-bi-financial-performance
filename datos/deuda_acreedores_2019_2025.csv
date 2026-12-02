@@ -1,0 +1,129 @@
+anio,bloque,clave,valor_miles_mxn,documento,ubicacion
+2019,Instrumento,Bonos,1484205582,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada
+2019,Instrumento,Certificados bursátiles,174798102,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada
+2019,Instrumento,Créditos,219685687,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada
+2019,Instrumento,Financiamiento de proyectos y de activos,69297464,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada
+2019,Instrumento,Intereses devengados,33146807,2020_Pemex_EFCD.pdf,Nota Deuda: intereses devengados al cierre
+2019,Intereses,Intereses pagados en el año,127945203,2020_Pemex_EFCD.pdf,Estado de flujo de efectivo
+2019,Moneda,EUR,305546401,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2019,Moneda,Intereses devengados,33146807,2020_Pemex_EFCD.pdf,Nota Deuda: intereses devengados al cierre
+2019,Moneda,JPY,30148292,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2019,Moneda,MXN,217238336,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2019,Moneda,Otras,41553990,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2019,Moneda,UDI,41388521,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2019,Moneda,USD,1312111295,2020_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2019,Total,Intereses devengados,33146807,2020_Pemex_EFCD.pdf,Nota Deuda
+2019,Total,Principal,1947986835,2020_Pemex_EFCD.pdf,Total del principal en moneda nacional
+2020,Instrumento,Bonos,1652876359,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada
+2020,Instrumento,Certificados bursátiles,150599526,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada
+2020,Instrumento,Créditos,249431753,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada
+2020,Instrumento,Financiamiento de proyectos y de activos,62476364,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada
+2020,Instrumento,Intereses devengados,42656852,2021_Pemex_EFCD.pdf,Nota Deuda: intereses devengados al cierre
+2020,Instrumento,Otros,99665260,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada
+2020,Intereses,Intereses pagados en el año,130989150,2021_Pemex_EFCD.pdf,Estado de flujo de efectivo
+2020,Moneda,EUR,320069694,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2020,Moneda,Intereses devengados,42656852,2021_Pemex_EFCD.pdf,Nota Deuda: intereses devengados al cierre
+2020,Moneda,JPY,21243790,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2020,Moneda,MXN,251720082,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2020,Moneda,Otras,33355569,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2020,Moneda,UDI,37346014,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2020,Moneda,USD,1551314113,2021_Pemex_EFCD.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2020,Total,Intereses devengados,42656852,2021_Pemex_EFCD.pdf,Nota Deuda
+2020,Total,Principal,2215049262,2021_Pemex_EFCD.pdf,Total del principal en moneda nacional
+2021,Instrumento,Bonos,1547638827,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2021,Instrumento,Certificados bursátiles,128882760,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2021,Instrumento,Créditos,371174055,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2021,Instrumento,Financiamiento de proyectos y de activos,60828594,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2021,Instrumento,Intereses devengados,37338471,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: intereses devengados al cierre
+2021,Instrumento,Otros,103404388,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2021,Intereses,Intereses pagados en el año,157256625,PetroleosMexicanos_efc 2022.pdf,Estado de flujo de efectivo
+2021,Moneda,EUR,266231444,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2021,Moneda,Intereses devengados,37338471,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: intereses devengados al cierre
+2021,Moneda,JPY,19663527,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2021,Moneda,MXN,283253094,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2021,Moneda,Otras,30503050,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2021,Moneda,UDI,35454689,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2021,Moneda,USD,1576822820,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2021,Total,Intereses devengados,37338471,PetroleosMexicanos_efc 2022.pdf,Nota Deuda
+2021,Total,Principal,2211928624,PetroleosMexicanos_efc 2022.pdf,Total del principal en moneda nacional
+2022,Instrumento,Bonos,1391092570,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2022,Instrumento,Certificados bursátiles,131622011,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2022,Instrumento,Créditos,365595860,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2022,Instrumento,Financiamiento de proyectos y de activos,45603234,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2022,Instrumento,Intereses devengados,39363297,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: intereses devengados al cierre
+2022,Instrumento,Otros,118187024,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada
+2022,Intereses,Intereses pagados en el año,153956690,PetroleosMexicanos_efc 2022.pdf,Estado de flujo de efectivo
+2022,Moneda,EUR,202486138,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2022,Moneda,Intereses devengados,39363297,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: intereses devengados al cierre
+2022,Moneda,JPY,16157618,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2022,Moneda,MXN,306195522,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2022,Moneda,Otras,18138980,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2022,Moneda,UDI,38085401,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2022,Moneda,USD,1471037040,PetroleosMexicanos_efc 2022.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2022,Total,Intereses devengados,39363297,PetroleosMexicanos_efc 2022.pdf,Nota Deuda
+2022,Total,Principal,2052100699,PetroleosMexicanos_efc 2022.pdf,Total del principal en moneda nacional
+2023,Instrumento,Bonos,1170714112,efd_2024.pdf,Nota Deuda: deuda documentada
+2023,Instrumento,Certificados bursátiles,133643802,efd_2024.pdf,Nota Deuda: deuda documentada
+2023,Instrumento,Créditos,338512554,efd_2024.pdf,Nota Deuda: deuda documentada
+2023,Instrumento,Financiamiento de proyectos y de activos,29404268,efd_2024.pdf,Nota Deuda: deuda documentada
+2023,Instrumento,Intereses devengados,37565970,efd_2024.pdf,Nota Deuda: intereses devengados al cierre
+2023,Instrumento,Otros,84629651,efd_2024.pdf,Nota Deuda: deuda documentada
+2023,Intereses,Intereses pagados en el año,144050336,efd_2024.pdf,Estado de flujo de efectivo
+2023,Moneda,EUR,144474240,efd_2024.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2023,Moneda,Intereses devengados,37565970,efd_2024.pdf,Nota Deuda: intereses devengados al cierre
+2023,Moneda,JPY,9590744,efd_2024.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2023,Moneda,MXN,303103115,efd_2024.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2023,Moneda,Otras,9680517,efd_2024.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2023,Moneda,UDI,39871129,efd_2024.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2023,Moneda,USD,1250184642,efd_2024.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2023,Total,Intereses devengados,37565970,efd_2024.pdf,Nota Deuda
+2023,Total,Principal,1756904387,efd_2024.pdf,Total del principal en moneda nacional
+2023,Vencimiento,V1,477221594,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2023,Vencimiento,V2,115915343,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2023,Vencimiento,V3,177380059,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2023,Vencimiento,V4,128553270,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2023,Vencimiento,V5,85575793,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2023,Vencimiento,V6,809824298,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2024,Instrumento,Bonos,1375840196,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2024,Instrumento,Certificados bursátiles,72910781,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2024,Instrumento,Créditos,428060415,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2024,Instrumento,Financiamiento de proyectos y de activos,29227475,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2024,Instrumento,Intereses devengados,38726495,E.F. Consolidados 2025.pdf,Nota Deuda: intereses devengados al cierre
+2024,Instrumento,Otros,34006893,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2024,Intereses,Intereses pagados en el año,148380958,E.F. Consolidados 2025.pdf,Estado de flujo de efectivo
+2024,Moneda,EUR,136091806,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2024,Moneda,Intereses devengados,38726495,E.F. Consolidados 2025.pdf,Nota Deuda: intereses devengados al cierre
+2024,Moneda,JPY,10306353,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2024,Moneda,MXN,230261924,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2024,Moneda,Otras,11412443,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2024,Moneda,UDI,41592362,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2024,Moneda,USD,1510380872,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2024,Total,Intereses devengados,38726495,E.F. Consolidados 2025.pdf,Nota Deuda
+2024,Total,Principal,1940045760,E.F. Consolidados 2025.pdf,Total del principal en moneda nacional
+2024,Vencimiento,V1,425218517,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2024,Vencimiento,V2,320150123,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2024,Vencimiento,V3,153134281,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2024,Vencimiento,V4,113244101,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2024,Vencimiento,V5,76325207,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2024,Vencimiento,V6,890700026,efd_2024.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2025,Instrumento,Bonos,976476291,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2025,Instrumento,Certificados bursátiles,74499633,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2025,Instrumento,Créditos,409854996,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2025,Instrumento,Financiamiento de proyectos y de activos,20712888,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2025,Instrumento,Intereses devengados,29811474,E.F. Consolidados 2025.pdf,Nota Deuda: intereses devengados al cierre
+2025,Instrumento,Otros,19942808,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada
+2025,Intereses,Intereses pagados en el año,149914573,E.F. Consolidados 2025.pdf,Estado de flujo de efectivo
+2025,Moneda,EUR,51922592,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2025,Moneda,Intereses devengados,29811474,E.F. Consolidados 2025.pdf,Nota Deuda: intereses devengados al cierre
+2025,Moneda,JPY,9165982,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2025,Moneda,MXN,135830336,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2025,Moneda,UDI,43138222,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2025,Moneda,USD,1261429484,E.F. Consolidados 2025.pdf,Nota Deuda: deuda documentada (equivalente en pesos)
+2025,Total,Intereses devengados,29811474,E.F. Consolidados 2025.pdf,Nota Deuda
+2025,Total,Principal,1501486616,E.F. Consolidados 2025.pdf,Total del principal en moneda nacional
+2025,Vencimiento,V1,345227971,E.F. Consolidados 2025.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2025,Vencimiento,V2,84555621,E.F. Consolidados 2025.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2025,Vencimiento,V3,158916761,E.F. Consolidados 2025.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2025,Vencimiento,V4,99401877,E.F. Consolidados 2025.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2025,Vencimiento,V5,141672702,E.F. Consolidados 2025.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)
+2025,Vencimiento,V6,701523158,E.F. Consolidados 2025.pdf,Nota Deuda: horizonte de vencimientos (principal e intereses)

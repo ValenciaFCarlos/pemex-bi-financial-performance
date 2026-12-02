@@ -1,0 +1,289 @@
+anio,concepto,valor_mxn,fuente,reporte,fecha_presentacion
+2019,Revenue,1401971185000,json,0001193125-22-134002,2022-04-29
+2020,Revenue,953661844000,json,0000932782-23-000004,2023-04-28
+2021,Revenue,1495628620000,json,0000932782-24-000004,2024-04-30
+2022,Revenue,2383388309000,json,0000932782-25-000008,2025-04-29
+2023,Revenue,1719937618000,htm,20-F FY2025,2026-04-30
+2024,Revenue,1672672906000,htm,20-F FY2025,2026-04-30
+2025,Revenue,1528515726000,htm,20-F FY2025,2026-04-30
+2019,GrossProfit,247754607000,json,0001193125-22-134002,2022-04-29
+2020,GrossProfit,84693454000,json,0000932782-23-000004,2023-04-28
+2021,GrossProfit,427767323000,json,0000932782-24-000004,2024-04-30
+2022,GrossProfit,601287266000,json,0000932782-25-000008,2025-04-29
+2023,GrossProfit,310466311000,htm,20-F FY2025,2026-04-30
+2024,GrossProfit,183732039000,htm,20-F FY2025,2026-04-30
+2025,GrossProfit,259917311000,htm,20-F FY2025,2026-04-30
+2019,ProfitLossFromOperatingActivities,102828630000,json,0001193125-22-134002,2022-04-29
+2020,ProfitLossFromOperatingActivities,-63063100000,json,0000932782-23-000004,2023-04-28
+2021,ProfitLossFromOperatingActivities,228927832000,json,0000932782-24-000004,2024-04-30
+2022,ProfitLossFromOperatingActivities,445458684000,json,0000932782-25-000008,2025-04-29
+2023,ProfitLossFromOperatingActivities,122951366000,htm,20-F FY2025,2026-04-30
+2024,ProfitLossFromOperatingActivities,-15989872000,htm,20-F FY2025,2026-04-30
+2025,ProfitLossFromOperatingActivities,34194780000,htm,20-F FY2025,2026-04-30
+2019,ProfitLoss,-282112024000,json,0001193125-22-134002,2022-04-29
+2020,ProfitLoss,-509052065000,json,0000932782-23-000004,2023-04-28
+2021,ProfitLoss,-294775877000,json,0000932782-24-000004,2024-04-30
+2022,ProfitLoss,99998470000,json,0000932782-25-000008,2025-04-29
+2023,ProfitLoss,8151664000,htm,20-F FY2025,2026-04-30
+2024,ProfitLoss,-780587954000,htm,20-F FY2025,2026-04-30
+2025,ProfitLoss,-81665432000,htm,20-F FY2025,2026-04-30
+2019,DepreciationAndAmortisationExpense,137187010000,json,0001193125-22-134002,2022-04-29
+2020,DepreciationAndAmortisationExpense,129631820000,json,0000932782-23-000004,2023-04-28
+2021,DepreciationAndAmortisationExpense,133431365000,json,0000932782-24-000004,2024-04-30
+2022,DepreciationAndAmortisationExpense,139771815000,json,0000932782-25-000008,2025-04-29
+2023,DepreciationAndAmortisationExpense,137555276000,htm,20-F FY2025,2026-04-30
+2024,DepreciationAndAmortisationExpense,146850208000,htm,20-F FY2025,2026-04-30
+2025,DepreciationAndAmortisationExpense,153518664000,htm,20-F FY2025,2026-04-30
+2019,AdministrativeExpense,130768822000,json,0001193125-22-134002,2022-04-29
+2020,AdministrativeExpense,145894444000,json,0000932782-23-000004,2023-04-28
+2021,AdministrativeExpense,150432311000,json,0000932782-24-000004,2024-04-30
+2022,AdministrativeExpense,153879066000,json,0000932782-25-000008,2025-04-29
+2023,AdministrativeExpense,170116531000,htm,20-F FY2025,2026-04-30
+2024,AdministrativeExpense,179206176000,htm,20-F FY2025,2026-04-30
+2025,AdministrativeExpense,194961619000,htm,20-F FY2025,2026-04-30
+2019,FinanceCosts,132861340000,json,0001193125-22-134002,2022-04-29
+2020,FinanceCosts,161765242000,json,0000932782-23-000004,2023-04-28
+2021,FinanceCosts,164571647000,json,0000932782-24-000004,2024-04-30
+2022,FinanceCosts,159683880000,json,0000932782-25-000008,2025-04-29
+2023,FinanceCosts,152171381000,htm,20-F FY2025,2026-04-30
+2024,FinanceCosts,158901950000,htm,20-F FY2025,2026-04-30
+2025,FinanceCosts,149980626000,htm,20-F FY2025,2026-04-30
+2019,CashFlowsFromUsedInOperatingActivities,85220514000,json,0001193125-22-134002,2022-04-29
+2020,CashFlowsFromUsedInOperatingActivities,65293662000,json,0000932782-23-000004,2023-04-28
+2021,CashFlowsFromUsedInOperatingActivities,189235312000,json,0000932782-24-000004,2024-04-30
+2022,CashFlowsFromUsedInOperatingActivities,356637792000,json,0000932782-25-000008,2025-04-29
+2023,CashFlowsFromUsedInOperatingActivities,311945546000,htm,20-F FY2025,2026-04-30
+2024,CashFlowsFromUsedInOperatingActivities,322908562000,htm,20-F FY2025,2026-04-30
+2025,CashFlowsFromUsedInOperatingActivities,155222641000,htm,20-F FY2025,2026-04-30
+2019,CashFlowsFromUsedInInvestingActivities,-111298803000,json,0001193125-22-134002,2022-04-29
+2020,CashFlowsFromUsedInInvestingActivities,-141139643000,json,0000932782-23-000004,2023-04-28
+2021,CashFlowsFromUsedInInvestingActivities,-262235558000,json,0000932782-24-000004,2024-04-30
+2022,CashFlowsFromUsedInInvestingActivities,-372934876000,json,0000932782-25-000008,2025-04-29
+2023,CashFlowsFromUsedInInvestingActivities,-266971657000,htm,20-F FY2025,2026-04-30
+2024,CashFlowsFromUsedInInvestingActivities,-272318907000,htm,20-F FY2025,2026-04-30
+2025,CashFlowsFromUsedInInvestingActivities,-235277389000,htm,20-F FY2025,2026-04-30
+2019,CashFlowsFromUsedInFinancingActivities,4973922000,json,0001193125-22-134002,2022-04-29
+2020,CashFlowsFromUsedInFinancingActivities,47224710000,json,0000932782-23-000004,2023-04-28
+2021,CashFlowsFromUsedInFinancingActivities,99379591000,json,0000932782-24-000004,2024-04-30
+2022,CashFlowsFromUsedInFinancingActivities,11189055000,json,0000932782-25-000008,2025-04-29
+2023,CashFlowsFromUsedInFinancingActivities,-28762404000,htm,20-F FY2025,2026-04-30
+2024,CashFlowsFromUsedInFinancingActivities,-59733235000,htm,20-F FY2025,2026-04-30
+2025,CashFlowsFromUsedInFinancingActivities,167434189000,htm,20-F FY2025,2026-04-30
+2019,CashAndCashEquivalents,60621631000,json,0000932782-23-000004,2023-04-28
+2020,CashAndCashEquivalents,39989781000,json,0000932782-24-000004,2024-04-30
+2021,CashAndCashEquivalents,76506447000,json,0000932782-25-000008,2025-04-29
+2022,CashAndCashEquivalents,64414511000,htm,20-F FY2025,2026-04-30
+2023,CashAndCashEquivalents,68747376000,htm,20-F FY2025,2026-04-30
+2024,CashAndCashEquivalents,88841826000,htm,20-F FY2025,2026-04-30
+2025,CashAndCashEquivalents,162651289000,htm,20-F FY2025,2026-04-30
+2019,CurrentAssets,343035041000,json,0001193125-21-162651,2021-05-17
+2020,CurrentAssets,329859739000,json,0001193125-22-134002,2022-04-29
+2021,CurrentAssets,458394044000,json,0000932782-23-000004,2023-04-28
+2022,CurrentAssets,527894778000,json,0000932782-24-000004,2024-04-30
+2023,CurrentAssets,538540746000,json,0000932782-25-000008,2025-04-29
+2024,CurrentAssets,439554720000,htm,20-F FY2025,2026-04-30
+2025,CurrentAssets,502236040000,htm,20-F FY2025,2026-04-30
+2019,CurrentLiabilities,552203628000,json,0001193125-21-162651,2021-05-17
+2020,CurrentLiabilities,772410071000,json,0001193125-22-134002,2022-04-29
+2021,CurrentLiabilities,922648330000,json,0000932782-23-000004,2023-04-28
+2022,CurrentLiabilities,929737258000,json,0000932782-24-000004,2024-04-30
+2023,CurrentLiabilities,1123717661000,json,0000932782-25-000008,2025-04-29
+2024,CurrentLiabilities,1207523381000,htm,20-F FY2025,2026-04-30
+2025,CurrentLiabilities,1032777060000,htm,20-F FY2025,2026-04-30
+2019,Equity,-1931409302000,json,0000932782-23-000004,2023-04-28
+2020,Equity,-2404727030000,json,0000932782-24-000004,2024-04-30
+2021,Equity,-2170000783000,json,0000932782-25-000008,2025-04-29
+2022,Equity,-1768822225000,htm,20-F FY2025,2026-04-30
+2023,Equity,-1652978810000,htm,20-F FY2025,2026-04-30
+2024,Equity,-1983775736000,htm,20-F FY2025,2026-04-30
+2025,Equity,-1905806170000,htm,20-F FY2025,2026-04-30
+2019,Borrowings,2035079540000,json,0001193125-21-162651,2021-05-17
+2020,Borrowings,2232694117000,json,0001193125-22-134002,2022-04-29
+2021,Borrowings,2211701630000,json,0000932782-23-000004,2023-04-28
+2022,Borrowings,1853421785000,json,0000932782-24-000004,2024-04-30
+2023,Borrowings,1577509797000,json,0000932782-25-000008,2025-04-29
+2024,Borrowings,1745481072000,json,0000932782-25-000025,2025-09-02
+2019,DeudaFinancieraTotal,1983174088000,json,0001193125-21-162651+0001193125-21-162651,2021-05-17
+2020,DeudaFinancieraTotal,2258727317000,json,0001193125-22-134002+0001193125-22-134002,2022-04-29
+2021,DeudaFinancieraTotal,2249695894000,json,0000932782-23-000004+0000932782-23-000004,2023-04-28
+2022,DeudaFinancieraTotal,2091463996000,json,0000932782-24-000004+0000932782-24-000004,2024-04-30
+2023,DeudaFinancieraTotal,1794470357000,json,0000932782-25-000008+0000932782-25-000008,2025-04-29
+2024,DeudaFinancieraTotal,1978772255000,json,0000932782-25-000025+0000932782-25-000025,2025-09-02
+2025,DeudaFinancieraTotal,1531298090000,anexo 4T25D,Anexos 4T25D.xlsx hoja 28,
+2019,DeudaCortoPlazo,244924185000,json,0001193125-21-162651,2021-05-17
+2019,DeudaLargoPlazo,1738249903000,json,0001193125-21-162651,2021-05-17
+2020,DeudaCortoPlazo,391097267000,json,0001193125-22-134002,2022-04-29
+2020,DeudaLargoPlazo,1867630050000,json,0001193125-22-134002,2022-04-29
+2021,DeudaCortoPlazo,492283613000,json,0000932782-23-000004,2023-04-28
+2021,DeudaLargoPlazo,1757412281000,json,0000932782-23-000004,2023-04-28
+2022,DeudaCortoPlazo,465947683000,json,0000932782-24-000004,2024-04-30
+2022,DeudaLargoPlazo,1625516313000,json,0000932782-24-000004,2024-04-30
+2023,DeudaCortoPlazo,477221594000,json,0000932782-25-000008,2025-04-29
+2023,DeudaLargoPlazo,1317248763000,json,0000932782-25-000008,2025-04-29
+2024,DeudaCortoPlazo,425218517000,json,0000932782-25-000025,2025-09-02
+2024,DeudaLargoPlazo,1553553738000,json,0000932782-25-000025,2025-09-02
+2025,DeudaCortoPlazo,345227970831,anexo 4T25D,Anexos 4T25D.xlsx hoja 28,
+2025,DeudaLargoPlazo,1186070118917,anexo 4T25D,Anexos 4T25D.xlsx hoja 28,
+2019,EBITDA,397180117024,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 31,
+2020,EBITDA,180386418724,anexo 4T21D,Anexos 4T21D.xlsx hoja 31,
+2021,EBITDA,493420194547,anexo 4T21D,Anexos 4T21D.xlsx hoja 31,
+2022,EBITDA,733946311300,anexo 4T23D,Anexos 4T23D.xlsx hoja 33,
+2023,EBITDA,355472677562,anexo 4T23D,Anexos 4T23D.xlsx hoja 33,
+2024,EBITDA,246493901400,anexo 4T25D,Anexos 4T25D.xlsx hoja 33,
+2025,EBITDA,284103964300,anexo 4T25D,Anexos 4T25D.xlsx hoja 33,
+2019,DistributionCosts,21885911038,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 17,
+2020,DistributionCosts,12436241354,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2021,DistributionCosts,15038549971,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2022,DistributionCosts,16305036191,anexo 4T23D,Anexos 4T23D.xlsx hoja 19,
+2023,DistributionCosts,15792232840,anexo 4T23D,Anexos 4T23D.xlsx hoja 19,
+2024,DistributionCosts,8184035046,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2025,DistributionCosts,15798218254,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2019,AportacionesGF,122131000000,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 30,
+2020,AportacionesGF,46256000000,anexo 4T21D,Anexos 4T21D.xlsx hoja 30,
+2021,AportacionesGF,316354128976,anexo 4T21D,Anexos 4T21D.xlsx hoja 30,
+2022,AportacionesGF,188306717000,anexo 4T23D,Anexos 4T23D.xlsx hoja 32,
+2023,AportacionesGF,166615123000,anexo 4T23D,Anexos 4T23D.xlsx hoja 32,
+2024,AportacionesGF,156509050000,anexo 4T25D,Anexos 4T25D.xlsx hoja 32,
+2025,AportacionesGF,395313191000,anexo 4T25D,Anexos 4T25D.xlsx hoja 32,
+2019,PagosPrincipal,1185042282730,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 30,
+2020,PagosPrincipal,1151962146971,anexo 4T21D,Anexos 4T21D.xlsx hoja 30,
+2021,PagosPrincipal,1707581580450,anexo 4T21D,Anexos 4T21D.xlsx hoja 30,
+2022,PagosPrincipal,1107159280000,anexo 4T23D,Anexos 4T23D.xlsx hoja 32,
+2023,PagosPrincipal,978854627000,anexo 4T23D,Anexos 4T23D.xlsx hoja 32,
+2024,PagosPrincipal,1148872172000,anexo 4T25D,Anexos 4T25D.xlsx hoja 32,
+2025,PagosPrincipal,1169025539000,anexo 4T25D,Anexos 4T25D.xlsx hoja 32,
+2019,PrestamosObtenidos,1167834946117,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 30,
+2020,PrestamosObtenidos,1288129868105,anexo 4T21D,Anexos 4T21D.xlsx hoja 30,
+2021,PrestamosObtenidos,1636216843578,anexo 4T21D,Anexos 4T21D.xlsx hoja 30,
+2022,PrestamosObtenidos,1064179416000,anexo 4T23D,Anexos 4T23D.xlsx hoja 32,
+2023,PrestamosObtenidos,881401059000,anexo 4T23D,Anexos 4T23D.xlsx hoja 32,
+2024,PrestamosObtenidos,1056523887000,anexo 4T25D,Anexos 4T25D.xlsx hoja 32,
+2025,PrestamosObtenidos,891182703000,anexo 4T25D,Anexos 4T25D.xlsx hoja 32,
+2019,VentasMexico,807020212461,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 17,
+2019,VentasExportacion,585842340318,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 17,
+2019,IngresosServicios,9108679588,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 17,
+2019,DeterioroPozos,31283154053,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 17,
+2019,CostoVentasDirecto,1122933424330,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 17,
+2019,OtrosIngresos,14940447000,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 17,
+2019,OtrosGastos,7211690504,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 17,
+2020,VentasMexico,503712029795,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2020,VentasExportacion,445234330591,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2020,IngresosServicios,4715483931,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2020,DeterioroPozos,36353699894,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2020,CostoVentasDirecto,832614690008,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2020,OtrosIngresos,11768845804,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2020,OtrosGastos,1194714500,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2021,VentasMexico,762114551213,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2021,VentasExportacion,728540827038,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2021,IngresosServicios,4973241222,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2021,DeterioroPozos,1210594934,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2021,CostoVentasDirecto,1066650702111,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2021,OtrosIngresos,17600465560,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2021,OtrosGastos,50969095995,anexo 4T21D,Anexos 4T21D.xlsx hoja 17,
+2022,VentasMexico,1192714212190,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2022,VentasExportacion,1073424789200,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2022,IngresosServicios,5385349678,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2022,DeterioroPozos,83538020925,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2022,CostoVentasDirecto,1698563021787,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2022,OtrosIngresos,39941072623,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2022,OtrosGastos,25585552863,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2023,VentasMexico,948666739377,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2023,VentasExportacion,767551509309,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2023,IngresosServicios,3695940851,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2023,DeterioroPozos,28797517488,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2023,CostoVentasDirecto,1380673789154,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2023,OtrosIngresos,15635954597,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2023,OtrosGastos,17242135829,anexo 4T23D,Anexos 4T23D.xlsx hoja 20,
+2024,VentasMexico,977651650261,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2024,VentasExportacion,691865470047,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2024,IngresosServicios,3155779355,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2024,DeterioroPozos,53477580456,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2024,CostoVentasDirecto,1435463286556,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2024,OtrosIngresos,18548008740,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2024,OtrosGastos,15545351576,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2025,VentasMexico,987969195940,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2025,VentasExportacion,537845525769,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2025,IngresosServicios,2700972720,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2025,DeterioroPozos,8077449078,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2025,CostoVentasDirecto,1260520966389,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2025,OtrosIngresos,30279524254,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2025,OtrosGastos,32310240091,anexo 4T25D,Anexos 4T25D.xlsx hoja 19,
+2019,SegVentas|Exploración y Producción,409059838314,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2019,SegRendOper|Exploración y Producción,37788136182,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2019,SegVentas|Transformación Industrial,791912880629,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2019,SegRendOper|Transformación Industrial,-70607474490,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2019,SegVentas|Corporativo y otros,16380597860,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2019,SegRendOper|Corporativo y otros,-5844481293,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2019,SegVentas|Logística,0,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2019,SegRendOper|Logística,67452755211,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2019,SegVentas|Comercializadoras,175509188554,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2019,SegRendOper|Comercializadoras,8278864853,anexo 4T19D,Anexos 4T19D.xlsx hoja 33,
+2020,SegVentas|Exploración y Producción,301393450953,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2020,SegRendOper|Exploración y Producción,116056363988,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2020,SegVentas|Transformación Industrial,477729504317,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2020,SegRendOper|Transformación Industrial,-213634077567,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2020,SegVentas|Corporativo y otros,10036669168,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2020,SegRendOper|Corporativo y otros,663843729,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2020,SegVentas|Logística,0,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2020,SegRendOper|Logística,26121258364,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2020,SegVentas|Comercializadoras,159786735990,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2020,SegRendOper|Comercializadoras,7712759374,anexo 4T20_D,Anexos 4T20_D.xlsx hoja 32,
+2021,SegVentas|Exploración y Producción,468417238897,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2021,SegRendOper|Exploración y Producción,392751990988,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2021,SegVentas|Transformación Industrial,704624235622,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2021,SegRendOper|Transformación Industrial,-193707651141,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2021,SegVentas|Logística,0,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2021,SegRendOper|Logística,9429142665,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2021,SegVentas|Comercializadoras,304536716710,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2021,SegRendOper|Comercializadoras,13324316547,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2021,SegVentas|Corporativo y otros,13077187023,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2021,SegRendOper|Corporativo y otros,7180284396,anexo 4T21D,Anexos 4T21D.xlsx hoja 32,
+2023,SegVentas|Exploración y Producción,439640623231,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegRendOper|Exploración y Producción,318318879685,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegVentas|Transformación Industrial,751036700903,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegRendOper|Transformación Industrial,-223639667843,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegVentas|Logística,0,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegRendOper|Logística,-9715074294,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegVentas|Deer Park,173219484748,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegRendOper|Deer Park,11397505812,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegVentas|Comercializadoras,333396094702,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegRendOper|Comercializadoras,13957228147,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegVentas|Corporativo y otros,18925352308,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2023,SegRendOper|Corporativo y otros,12629128673,anexo 4T23D,Anexos 4T23D.xlsx hoja 35,
+2025,SegVentas|Exploración y Producción,222212028757,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegRendOper|Exploración y Producción,15161861760,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegVentas|Transformación Industrial,597903917030,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegRendOper|Transformación Industrial,29868565850,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegVentas|Logística,0,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegRendOper|Logística,-16403643980,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegVentas|Deer Park,149654155284,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegRendOper|Deer Park,-1118542351,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegVentas|Comercializadoras,532377489688,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegRendOper|Comercializadoras,6281699882,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegVentas|Corporativo y otros,23667162158,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2025,SegRendOper|Corporativo y otros,377529276,anexo 4T25D,Anexos 4T25D.xlsx hoja 34,
+2022,SegVentas|Exploración y Producción,580722598546,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegRendOper|Exploración y Producción,562885922399,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegVentas|Transformación Industrial,1095052314111,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegRendOper|Transformación Industrial,-163593840475,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegVentas|Logística,0,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegRendOper|Logística,-2452062089,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegVentas|Deer Park,238510432895,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegRendOper|Deer Park,22257794146,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegVentas|Comercializadoras,334364846959,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegRendOper|Comercializadoras,17873685150,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegVentas|Corporativo y otros,17488810566,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2022,SegRendOper|Corporativo y otros,8381809454,anexo 4T22D,Anexos 4T22D.xls hoja 35,
+2024,SegVentas|Exploración y Producción,347550311888,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegRendOper|Exploración y Producción,311072403190,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegVentas|Transformación Industrial,628919007708,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegRendOper|Transformación Industrial,-280117793847,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegVentas|Logística,0,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegRendOper|Logística,-2828397452,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegVentas|Deer Park,165980709424,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegRendOper|Deer Park,-1864365109,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegVentas|Comercializadoras,506782844408,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegRendOper|Comercializadoras,-8257600631,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegVentas|Corporativo y otros,20284542985,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2024,SegRendOper|Corporativo y otros,-34021194778,anexo 4T24_D,Anexos 4T24_D.xls hoja 35,
+2022,SegVentas|Incentivo a combustibles (Gobierno Federal),111863956131,anexo 4T22D,Anexos 4T22D.xls hoja 35,

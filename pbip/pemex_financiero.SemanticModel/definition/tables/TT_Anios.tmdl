@@ -1,0 +1,28 @@
+/// Años 2019-2025 para la tendencia del tooltip de la página 02 (no se filtra por el selector de año). Tabla desconectada.
+table TT_Anios
+	lineageTag: 18d9383f-c1ca-4582-a86b-fe183535e5c5
+
+	column 'Año tendencia'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6430b737-8d55-4632-b4b2-5d0cbeaa2f7d
+		summarizeBy: none
+		sourceColumn: [Año tendencia]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Año corto'
+		dataType: string
+		lineageTag: f82c6cc3-4fd5-4081-b86d-1fc04736d97a
+		summarizeBy: none
+		sourceColumn: [Año corto]
+		sortByColumn: 'Año tendencia'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TT_Anios = calculated
+		mode: import
+		source = DATATABLE ( "Año tendencia", INTEGER, "Año corto", STRING, { { 2019, "'19" }, { 2020, "'20" }, { 2021, "'21" }, { 2022, "'22" }, { 2023, "'23" }, { 2024, "'24" }, { 2025, "'25" } } )
+
+	annotation PBI_Id = 2f11fd5547fa44caa9896e3c93ff7817
+

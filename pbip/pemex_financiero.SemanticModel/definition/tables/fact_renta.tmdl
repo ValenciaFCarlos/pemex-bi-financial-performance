@@ -1,0 +1,88 @@
+/// Renta petrolera 2019-2025: derechos e impuestos de Pemex (estados financieros dictaminados) y finanzas publicas de SHCP (Estadisticas Oportunas, Libre Uso MX). Una fila por ano y concepto; el CSV viene en miles de pesos y el paso Escala a pesos lo lleva a pesos completos.
+table fact_renta
+	lineageTag: ddadb6a8-c4aa-4913-8a8f-e01bc0121615
+
+	/// Ano (calendario).
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7383bd07-df7c-4622-bfaf-8e6e663db28c
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clave del concepto: DerechosImpuestosPagados, DUC, DEXTH, DEXPH, ISR, DPB (dictaminados) o IngresosSectorPublico, IngresosPetrolerosSP, IngresosPetrolerosGF, IngresosPresupGF, GastoNetoPagadoSP (SHCP).
+	column concepto
+		dataType: string
+		isHidden
+		lineageTag: 465270bb-5412-476a-8aea-ef25e706b0d3
+		summarizeBy: none
+		sourceColumn: concepto
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Valor en pesos MXN completos (miles de pesos de la fuente x 1,000 en el paso Escala a pesos).
+	column valor_mxn
+		dataType: int64
+		formatString: #,0
+		lineageTag: 7b8d4554-412c-44ca-a098-0f00ad5bda76
+		summarizeBy: none
+		sourceColumn: valor_mxn
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Naturaleza de la cifra: pagado (flujo de efectivo), causado, pagos netos o flujo anual pagado (SHCP).
+	column tipo_dato
+		dataType: string
+		lineageTag: 4ff82af6-a005-497e-be1b-bf0a00f2907e
+		summarizeBy: none
+		sourceColumn: tipo_dato
+
+		annotation SummarizationSetBy = Automatic
+
+	/// PDF dictaminado mas reciente donde aparece la cifra, o Cuenta_Publica_2011_Actual.csv (SHCP).
+	column documento
+		dataType: string
+		lineageTag: 95551895-30cb-4850-9235-65a7ca630331
+		summarizeBy: none
+		sourceColumn: documento
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Nota o clave SHCP de donde sale la cifra.
+	column ubicacion
+		dataType: string
+		lineageTag: eb15ab4c-3226-41c1-a034-908304cf716b
+		summarizeBy: none
+		sourceColumn: ubicacion
+
+		annotation SummarizationSetBy = Automatic
+
+	/// 31-dic del ano (clave hacia Dim_Calendar).
+	column Fecha
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: deca3ac2-93ca-41d0-af05-3854cfdeace9
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_renta = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(RutaDatos & "\renta_petrolera_2019_2025.csv"), [Delimiter = ",", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"anio", Int64.Type}, {"concepto", type text}, {"valor_miles_mxn", Int64.Type}, {"tipo_dato", type text}, {"documento", type text}, {"ubicacion", type text}}, "en-US"),
+				    #"Escala a pesos" = Table.RemoveColumns(Table.AddColumn(#"Changed Type", "valor_mxn", each [valor_miles_mxn] * 1000, Int64.Type), {"valor_miles_mxn"}),
+				    #"Added Fecha" = Table.AddColumn(#"Escala a pesos", "Fecha", each #date([anio], 12, 31), type date)
+				in
+				    #"Added Fecha"
+
+	annotation PBI_ResultType = Table
+

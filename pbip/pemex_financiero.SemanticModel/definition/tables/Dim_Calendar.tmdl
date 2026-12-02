@@ -1,0 +1,792 @@
+/// Calendario DAX (plantilla de calendario es-MX) adaptado a Pemex: rango en anos completos y ultima fecha con datos sobre la union de fact_anual[Fecha] y fact_trimestral[Fecha]; columnas renombradas al espanol 1 a 1. Ano fiscal SIN ASIGNAR (columnas Fiscal ocultas).
+table Dim_Calendar
+	lineageTag: 475fcf7d-ec77-5d48-b860-c93fcd40eb1f
+	dataCategory: Time
+
+	column Fecha
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		displayFolder: Fecha
+		lineageTag: a5316f09-e58c-5c5b-ac47-3408efc3ba70
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Fecha]
+
+		annotation SummarizationSetBy = Automatic
+
+	column FechaClave
+		dataType: int64
+		isHidden
+		displayFolder: Fecha
+		lineageTag: d9181d1f-45e8-5554-b896-1e48605f8d87
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [FechaClave]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año
+		dataType: int64
+		formatString: 0
+		displayFolder: Año
+		lineageTag: 70ca2b69-f5a1-5863-9d90-daa977bca0e7
+		summarizeBy: none
+		sourceColumn: [Anio]
+
+		annotation SummarizationSetBy = Automatic
+
+	column TrimestreNum
+		dataType: int64
+		isHidden
+		displayFolder: Trimestre
+		lineageTag: 519c6a4b-a2d4-5a81-8d0b-1d62061e2408
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [TrimestreNum]
+
+		annotation SummarizationSetBy = Automatic
+
+	column MesNum
+		dataType: int64
+		isHidden
+		displayFolder: Mes
+		lineageTag: a836c84d-7df9-5e5c-af34-fe32432f8909
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MesNum]
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiaNum
+		dataType: int64
+		isHidden
+		displayFolder: Fecha
+		lineageTag: e4f6feba-7dba-5685-b63d-817416672775
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DiaNum]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trimestre
+		dataType: string
+		displayFolder: Trimestre
+		lineageTag: 048feefb-04df-5252-ad6d-cdf6ed4b2762
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Trimestre]
+		sortByColumn: TrimestreNum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		dataType: string
+		displayFolder: Mes
+		lineageTag: ee9a30be-b6d0-5f17-b35e-018331d6a429
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes]
+		sortByColumn: MesNum
+
+		annotation SummarizationSetBy = Automatic
+
+	column MesCorto
+		dataType: string
+		displayFolder: Mes
+		lineageTag: 538fc119-c0af-58b6-82c1-8ab38cf1ceac
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MesCorto]
+		sortByColumn: MesNum
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiaSemanaNum
+		dataType: int64
+		isHidden
+		displayFolder: Semana
+		lineageTag: a3a45f01-ae71-55d6-a8b9-8839e295adc2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DiaSemanaNum]
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiaSemana
+		dataType: string
+		displayFolder: Semana
+		lineageTag: 4b6bb67d-5ac2-5285-84ea-d37393c3a88f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DiaSemana]
+		sortByColumn: DiaSemanaNum
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiaSemanaCorto
+		dataType: string
+		displayFolder: Semana
+		lineageTag: 236442c7-9335-5bc4-ad07-49238875fdec
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DiaSemanaCorto]
+		sortByColumn: DiaSemanaNum
+
+		annotation SummarizationSetBy = Automatic
+
+	column SemanaAnio
+		dataType: int64
+		isHidden
+		displayFolder: Semana
+		lineageTag: 27d87b85-38f6-5ad1-af01-99470fae8cf5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [SemanaAnio]
+
+		annotation SummarizationSetBy = Automatic
+
+	column SemanaISO
+		dataType: int64
+		isHidden
+		displayFolder: Semana
+		lineageTag: 920f96e0-28d2-5323-8f6a-e730feaa0d75
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [SemanaISO]
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnioISO
+		dataType: int64
+		isHidden
+		displayFolder: Semana
+		lineageTag: fdf62b0b-27d5-5a89-bbba-91f75e46f605
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AnioISO]
+
+		annotation SummarizationSetBy = Automatic
+
+	column InicioSemana
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		displayFolder: Semana
+		lineageTag: a6f13837-d78f-5ffc-90a2-8f719f93ec8d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [InicioSemana]
+
+		annotation SummarizationSetBy = Automatic
+
+	column FinSemana
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		displayFolder: Semana
+		lineageTag: 5bfd2e54-6448-54d4-9a5a-3b58a8948493
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [FinSemana]
+
+		annotation SummarizationSetBy = Automatic
+
+	column SemanaMes
+		dataType: int64
+		isHidden
+		displayFolder: Semana
+		lineageTag: c721cde8-584b-5fb6-b828-c3354af27db9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [SemanaMes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiaAnio
+		dataType: int64
+		isHidden
+		displayFolder: Fecha
+		lineageTag: 50069850-ec31-5110-b994-4659c04012ab
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DiaAnio]
+
+		annotation SummarizationSetBy = Automatic
+
+	column InicioMes
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		displayFolder: Mes
+		lineageTag: 8696fed4-5103-55e0-9b9c-49cdb868a918
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [InicioMes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column FinMes
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		displayFolder: Mes
+		lineageTag: feeed280-2b86-5675-80ab-b41948145866
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [FinMes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiasMes
+		dataType: int64
+		isHidden
+		displayFolder: Mes
+		lineageTag: f300377e-d092-5942-a665-b667cea51887
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DiasMes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column InicioTrimestre
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		displayFolder: Trimestre
+		lineageTag: 92af9d6b-35b0-5c3c-95f3-31de7875f703
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [InicioTrimestre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column FinTrimestre
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		displayFolder: Trimestre
+		lineageTag: 9e923873-b38b-5186-af1a-50e2a0eb7f18
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [FinTrimestre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column EsFinSemana
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: 7688617e-af9b-5f18-84e2-d8ad2c75f7fc
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EsFinSemana]
+
+		annotation SummarizationSetBy = Automatic
+
+	column EsDiaHabil
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: ce84202a-a911-5493-9524-3760580a8738
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EsDiaHabil]
+
+		annotation SummarizationSetBy = Automatic
+
+	column EsFinMes
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: 49665f9a-5df4-5eb4-a8f0-2c0b5cc1417e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EsFinMes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column AñoTrimestre
+		dataType: string
+		displayFolder: Trimestre
+		lineageTag: c39ad2b6-34f5-55a3-be32-1b1e9ccedb07
+		summarizeBy: none
+		sourceColumn: [AnioTrimestre]
+		sortByColumn: AnioTrimestreIndice
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnioTrimestreIndice
+		dataType: int64
+		isHidden
+		displayFolder: Trimestre
+		lineageTag: 6ca196fb-741c-5921-9143-6553a69c8b9f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AnioTrimestreIndice]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Año_Mes
+		dataType: string
+		displayFolder: Mes
+		lineageTag: bbd48eee-680a-5e61-9b1f-39fcb9cc3b01
+		summarizeBy: none
+		sourceColumn: [Anio_Mes]
+
+		annotation SummarizationSetBy = Automatic
+
+	column AñoMesCorto
+		dataType: string
+		displayFolder: Mes
+		lineageTag: def827b1-0764-5dd9-822c-d8cd3aa71929
+		summarizeBy: none
+		sourceColumn: [AnioMesCorto]
+		sortByColumn: MesIndice
+
+		annotation SummarizationSetBy = Automatic
+
+	column Semana
+		dataType: string
+		displayFolder: Semana
+		lineageTag: b0965a19-a708-5f65-8418-5f247d2da2ac
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Semana]
+
+		annotation SummarizationSetBy = Automatic
+
+	column SemanaISOEtiqueta
+		dataType: string
+		displayFolder: Semana
+		lineageTag: e6bd9e97-85c4-5500-8f89-1a839ed24ab9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [SemanaISOEtiqueta]
+
+		annotation SummarizationSetBy = Automatic
+
+	column MesIndice
+		dataType: int64
+		isHidden
+		displayFolder: Mes
+		lineageTag: 1566e2cb-da90-5146-a3d3-c9ae4d2f86a2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MesIndice]
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnioFiscal
+		dataType: int64
+		isHidden
+		displayFolder: Fiscal
+		lineageTag: 6367ef3c-041c-559d-9da6-69ac161178bb
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AnioFiscal]
+
+		annotation SummarizationSetBy = Automatic
+
+	column MesFiscalNum
+		dataType: int64
+		isHidden
+		displayFolder: Fiscal
+		lineageTag: 45bf607a-a499-579b-8d82-3b19e2d639fe
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MesFiscalNum]
+
+		annotation SummarizationSetBy = Automatic
+
+	column TrimestreFiscalNum
+		dataType: int64
+		isHidden
+		displayFolder: Fiscal
+		lineageTag: 00389658-71a2-575c-8b5d-7b4a6fca6003
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [TrimestreFiscalNum]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tiene_Datos
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: a7b408b2-f3f3-5997-8159-b6d9d5a2b528
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Tiene_Datos]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_Futuro
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: 4d35d573-21a7-558e-a82e-0087aa093e39
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_Futuro]
+
+		annotation SummarizationSetBy = Automatic
+
+	column DesfaseDias
+		dataType: int64
+		isHidden
+		displayFolder: Banderas
+		lineageTag: b245d92c-bf44-5650-974a-5978572a4c5d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DesfaseDias]
+
+		annotation SummarizationSetBy = Automatic
+
+	column DesfaseMeses
+		dataType: int64
+		isHidden
+		displayFolder: Banderas
+		lineageTag: 47e2cadb-adb0-550a-9f7f-7590d5c5f49c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DesfaseMeses]
+
+		annotation SummarizationSetBy = Automatic
+
+	column DesfaseTrimestres
+		dataType: int64
+		isHidden
+		displayFolder: Banderas
+		lineageTag: 8a63f578-7edc-51ab-a791-562563715b92
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DesfaseTrimestres]
+
+		annotation SummarizationSetBy = Automatic
+
+	column DesfaseAnios
+		dataType: int64
+		isHidden
+		displayFolder: Banderas
+		lineageTag: 9034e20e-2d38-539f-8c9f-7c00f718785b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DesfaseAnios]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_Ultimo_Mes_Datos
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: f89d78de-f6b0-5279-8c7c-e068cd8537b9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_Ultimo_Mes_Datos]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_Ultimos_3_Meses
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: 46000403-88c4-5709-963c-4cd198007c25
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_Ultimos_3_Meses]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_Ultimos_12_Meses
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: 300aa87d-5687-5799-81dd-66ddc2832253
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_Ultimos_12_Meses]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_YTD
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: c679dec6-43e9-5e66-b061-f77740a3b8af
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_YTD]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_QTD
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: 25c33e04-df1a-5f58-bea5-087fd692ba31
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_QTD]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_MTD
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: 2be9e0e7-0614-5901-a1c1-305788ff9685
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_MTD]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_Mes_Completo
+		dataType: boolean
+		displayFolder: Banderas
+		lineageTag: 0236dcea-233c-5ecc-a94a-6e4ea77d8e1c
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_Mes_Completo]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_AA_Ultimo_Mes_Datos
+		dataType: boolean
+		displayFolder: Banderas AA
+		lineageTag: c4fbd774-845d-559c-83a2-fdef8cdd76f0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_AA_Ultimo_Mes_Datos]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_AA_Ultimos_3_Meses
+		dataType: boolean
+		displayFolder: Banderas AA
+		lineageTag: f12b5076-82f5-551d-914d-9f1383ad1b18
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_AA_Ultimos_3_Meses]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_AA_Ultimos_12_Meses
+		dataType: boolean
+		displayFolder: Banderas AA
+		lineageTag: 02a81f16-a575-54e0-93bd-7d0a9f133890
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_AA_Ultimos_12_Meses]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_AA_YTD
+		dataType: boolean
+		displayFolder: Banderas AA
+		lineageTag: 2e10040a-c944-5867-9473-85567f6cd08f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_AA_YTD]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_AA_QTD
+		dataType: boolean
+		displayFolder: Banderas AA
+		lineageTag: babfeae1-7e39-5adf-8c4d-b27fe08c2d6d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_AA_QTD]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Es_AA_MTD
+		dataType: boolean
+		displayFolder: Banderas AA
+		lineageTag: 5bafcae4-da98-57c6-bb45-71cb50afdce0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Es_AA_MTD]
+
+		annotation SummarizationSetBy = Automatic
+
+	column TrimestreFiscal
+		dataType: string
+		isHidden
+		displayFolder: Fiscal
+		lineageTag: c1f9adbe-20c5-593d-8bc1-edb0a47dd05f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [TrimestreFiscal]
+		sortByColumn: TrimestreFiscalNum
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Jerarquia Calendario'
+		lineageTag: ddb509ec-9a95-5dcb-9522-73201a37d2aa
+
+		level Año
+			lineageTag: 3a9ea6f0-c9b1-5c42-82ae-0ba5ef884f45
+			column: Año
+
+		level Trimestre
+			lineageTag: ca499dcc-13ea-55aa-9ea2-44ad09838c61
+			column: Trimestre
+
+		level Mes
+			lineageTag: 10beb6e0-f999-547d-8461-6b09fe993e9c
+			column: Mes
+
+		level DiaNum
+			lineageTag: 3c8e2f7a-4208-5d99-bc1a-1c2e026a6043
+			column: DiaNum
+
+	partition Dim_Calendar = calculated
+		mode: import
+		source =
+				VAR MinDate = DATE ( YEAR ( MIN ( MIN ( fact_anual[Fecha] ), MIN ( fact_trimestral[Fecha] ) ) ), 1, 1 )          // adaptado Pemex: union de fact_anual y fact_trimestral
+				VAR MaxDataDate = MAX ( MAX ( fact_anual[Fecha] ), MAX ( fact_trimestral[Fecha] ) )                              // adaptado Pemex: union de fact_anual y fact_trimestral
+				VAR MaxDate = DATE ( YEAR ( MaxDataDate ), 12, 31 )
+				VAR Lang = "es-MX"                      // "es-MX" o "en-US"
+				VAR FiscalStartMonth = 1                // SIN ASIGNAR: por definir segun el pais
+				VAR FiscalYearNamedByEnd = TRUE ()      // SIN ASIGNAR: por definir segun el pais
+				VAR MaxMonthIndex = YEAR ( MaxDataDate ) * 12 + MONTH ( MaxDataDate )
+				VAR MaxQuarterIndex = YEAR ( MaxDataDate ) * 4 + QUARTER ( MaxDataDate )
+				VAR MaxDataDateLY = EDATE ( MaxDataDate, -12 )
+				VAR DataDates = DISTINCT ( UNION ( DISTINCT ( fact_anual[Fecha] ), DISTINCT ( fact_trimestral[Fecha] ) ) )                           // adaptado Pemex: union de fact_anual y fact_trimestral
+				VAR Step1 =
+				    ADDCOLUMNS (
+				        CALENDAR ( MinDate, MaxDate ),
+				        "DateKey", YEAR ( [Date] ) * 10000 + MONTH ( [Date] ) * 100 + DAY ( [Date] ),
+				        "Year", YEAR ( [Date] ),
+				        "QuarterNum", QUARTER ( [Date] ),
+				        "MonthNum", MONTH ( [Date] ),
+				        "DayNum", DAY ( [Date] ),
+				        "Quarter", "Q" & QUARTER ( [Date] ),
+				        "Month",
+				            VAR m = IF ( Lang = "es-MX", FORMAT ( [Date], "MMMM", "es-MX" ), FORMAT ( [Date], "MMMM", "en-US" ) )
+				            RETURN UPPER ( LEFT ( m, 1 ) ) & MID ( m, 2, 40 ),
+				        "MonthShort",
+				            VAR m = SUBSTITUTE ( IF ( Lang = "es-MX", FORMAT ( [Date], "MMM", "es-MX" ), FORMAT ( [Date], "MMM", "en-US" ) ), ".", "" )
+				            RETURN UPPER ( LEFT ( m, 1 ) ) & MID ( m, 2, 40 ),
+				        "WeekdayNum", WEEKDAY ( [Date], 2 ),
+				        "Weekday",
+				            VAR d = IF ( Lang = "es-MX", FORMAT ( [Date], "DDDD", "es-MX" ), FORMAT ( [Date], "DDDD", "en-US" ) )
+				            RETURN UPPER ( LEFT ( d, 1 ) ) & MID ( d, 2, 40 ),
+				        "WeekdayShort",
+				            VAR d = SUBSTITUTE ( IF ( Lang = "es-MX", FORMAT ( [Date], "DDD", "es-MX" ), FORMAT ( [Date], "DDD", "en-US" ) ), ".", "" )
+				            RETURN UPPER ( LEFT ( d, 1 ) ) & MID ( d, 2, 40 ),
+				        "WeekOfYear", WEEKNUM ( [Date], 2 ),
+				        "ISOWeek", WEEKNUM ( [Date], 21 ),
+				        "ISOYear", YEAR ( [Date] - WEEKDAY ( [Date], 2 ) + 4 ),
+				        "WeekStart", [Date] - WEEKDAY ( [Date], 2 ) + 1,
+				        "WeekEnd", [Date] + 7 - WEEKDAY ( [Date], 2 ),
+				        "WeekOfMonth", INT ( ( DAY ( [Date] ) - 1 ) / 7 ) + 1,
+				        "DayOfYear", INT ( [Date] - DATE ( YEAR ( [Date] ), 1, 1 ) + 1 ),
+				        "MonthStart", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+				        "MonthEnd", EOMONTH ( [Date], 0 ),
+				        "DaysInMonth", DAY ( EOMONTH ( [Date], 0 ) ),
+				        "QuarterStart", DATE ( YEAR ( [Date] ), ( QUARTER ( [Date] ) - 1 ) * 3 + 1, 1 ),
+				        "QuarterEnd", EOMONTH ( DATE ( YEAR ( [Date] ), QUARTER ( [Date] ) * 3, 1 ), 0 ),
+				        "IsWeekend", WEEKDAY ( [Date], 2 ) >= 6,
+				        "IsWorkday", WEEKDAY ( [Date], 2 ) <= 5,
+				        "IsMonthEnd", [Date] = EOMONTH ( [Date], 0 ),
+				        "YearQuarter", YEAR ( [Date] ) & "/Q" & QUARTER ( [Date] ),
+				        "YearQuarterIndex", YEAR ( [Date] ) * 4 + QUARTER ( [Date] ),
+				        "Year_Month", FORMAT ( [Date], "YYYY-MM" ),
+				        "YearMonthShort",
+				            VAR m = SUBSTITUTE ( IF ( Lang = "es-MX", FORMAT ( [Date], "MMM", "es-MX" ), FORMAT ( [Date], "MMM", "en-US" ) ), ".", "" )
+				            RETURN YEAR ( [Date] ) & "/" & UPPER ( LEFT ( m, 1 ) ) & MID ( m, 2, 40 ),
+				        "Week", YEAR ( [Date] ) & "-W" & FORMAT ( WEEKNUM ( [Date], 2 ), "00" ),
+				        "ISOWeekLabel", YEAR ( [Date] - WEEKDAY ( [Date], 2 ) + 4 ) & "-W" & FORMAT ( WEEKNUM ( [Date], 21 ), "00" ),
+				        "MonthIndex", YEAR ( [Date] ) * 12 + MONTH ( [Date] ),
+				        "FiscalYear",
+				            IF (
+				                FiscalStartMonth = 1,
+				                YEAR ( [Date] ),
+				                IF (
+				                    FiscalYearNamedByEnd,
+				                    YEAR ( [Date] ) + IF ( MONTH ( [Date] ) >= FiscalStartMonth, 1, 0 ),
+				                    YEAR ( [Date] ) - IF ( MONTH ( [Date] ) < FiscalStartMonth, 1, 0 )
+				                )
+				            ),
+				        "FiscalMonthNum", MOD ( MONTH ( [Date] ) - FiscalStartMonth + 12, 12 ) + 1,
+				        "FiscalQuarterNum", INT ( MOD ( MONTH ( [Date] ) - FiscalStartMonth + 12, 12 ) / 3 ) + 1,
+				        "Has_Data", [Date] IN DataDates,
+				        "Is_Future", [Date] > MaxDataDate,
+				        "DayOffset", INT ( [Date] - MaxDataDate ),
+				        "MonthOffset", ( YEAR ( [Date] ) * 12 + MONTH ( [Date] ) ) - MaxMonthIndex,
+				        "QuarterOffset", ( YEAR ( [Date] ) * 4 + QUARTER ( [Date] ) ) - MaxQuarterIndex,
+				        "YearOffset", YEAR ( [Date] ) - YEAR ( MaxDataDate )
+				    )
+				VAR Step2 =
+				    ADDCOLUMNS (
+				        Step1,
+				        "Is_Last_Data_Month", [MonthOffset] = 0,
+				        "Is_Last_3_Months", [MonthOffset] > -3 && [MonthOffset] <= 0,
+				        "Is_Last_12_Months", [MonthOffset] > -12 && [MonthOffset] <= 0,
+				        "Is_YTD", [Year] = YEAR ( MaxDataDate ) && [DayOfYear] <= INT ( MaxDataDate - DATE ( YEAR ( MaxDataDate ), 1, 1 ) + 1 ),
+				        "Is_QTD", [QuarterOffset] = 0 && [Date] <= MaxDataDate,
+				        "Is_MTD", [MonthOffset] = 0 && [Date] <= MaxDataDate,
+				        "Is_Complete_Month", [MonthEnd] <= MaxDataDate,
+				        "Is_LY_Last_Data_Month", [MonthOffset] = -12,
+				        "Is_LY_Last_3_Months", [MonthOffset] > -15 && [MonthOffset] <= -12,
+				        "Is_LY_Last_12_Months", [MonthOffset] > -24 && [MonthOffset] <= -12,
+				        "Is_LY_YTD", [Year] = YEAR ( MaxDataDate ) - 1 && [Date] <= MaxDataDateLY,
+				        "Is_LY_QTD", [QuarterOffset] = -4 && [Date] <= MaxDataDateLY,
+				        "Is_LY_MTD", [MonthOffset] = -12 && [Date] <= MaxDataDateLY,
+				        "FiscalQuarter", "FQ" & [FiscalQuarterNum]
+				    )
+				RETURN
+				    SELECTCOLUMNS (
+				        Step2,
+				        "Fecha", [Date],
+				        "FechaClave", [DateKey],
+				        "Anio", [Year],
+				        "TrimestreNum", [QuarterNum],
+				        "MesNum", [MonthNum],
+				        "DiaNum", [DayNum],
+				        "Trimestre", [Quarter],
+				        "Mes", [Month],
+				        "MesCorto", [MonthShort],
+				        "DiaSemanaNum", [WeekdayNum],
+				        "DiaSemana", [Weekday],
+				        "DiaSemanaCorto", [WeekdayShort],
+				        "SemanaAnio", [WeekOfYear],
+				        "SemanaISO", [ISOWeek],
+				        "AnioISO", [ISOYear],
+				        "InicioSemana", [WeekStart],
+				        "FinSemana", [WeekEnd],
+				        "SemanaMes", [WeekOfMonth],
+				        "DiaAnio", [DayOfYear],
+				        "InicioMes", [MonthStart],
+				        "FinMes", [MonthEnd],
+				        "DiasMes", [DaysInMonth],
+				        "InicioTrimestre", [QuarterStart],
+				        "FinTrimestre", [QuarterEnd],
+				        "EsFinSemana", [IsWeekend],
+				        "EsDiaHabil", [IsWorkday],
+				        "EsFinMes", [IsMonthEnd],
+				        "AnioTrimestre", [YearQuarter],
+				        "AnioTrimestreIndice", [YearQuarterIndex],
+				        "Anio_Mes", [Year_Month],
+				        "AnioMesCorto", [YearMonthShort],
+				        "Semana", [Week],
+				        "SemanaISOEtiqueta", [ISOWeekLabel],
+				        "MesIndice", [MonthIndex],
+				        "AnioFiscal", [FiscalYear],
+				        "MesFiscalNum", [FiscalMonthNum],
+				        "TrimestreFiscalNum", [FiscalQuarterNum],
+				        "Tiene_Datos", [Has_Data],
+				        "Es_Futuro", [Is_Future],
+				        "DesfaseDias", [DayOffset],
+				        "DesfaseMeses", [MonthOffset],
+				        "DesfaseTrimestres", [QuarterOffset],
+				        "DesfaseAnios", [YearOffset],
+				        "Es_Ultimo_Mes_Datos", [Is_Last_Data_Month],
+				        "Es_Ultimos_3_Meses", [Is_Last_3_Months],
+				        "Es_Ultimos_12_Meses", [Is_Last_12_Months],
+				        "Es_YTD", [Is_YTD],
+				        "Es_QTD", [Is_QTD],
+				        "Es_MTD", [Is_MTD],
+				        "Es_Mes_Completo", [Is_Complete_Month],
+				        "Es_AA_Ultimo_Mes_Datos", [Is_LY_Last_Data_Month],
+				        "Es_AA_Ultimos_3_Meses", [Is_LY_Last_3_Months],
+				        "Es_AA_Ultimos_12_Meses", [Is_LY_Last_12_Months],
+				        "Es_AA_YTD", [Is_LY_YTD],
+				        "Es_AA_QTD", [Is_LY_QTD],
+				        "Es_AA_MTD", [Is_LY_MTD],
+				        "TrimestreFiscal", [FiscalQuarter]
+				    )
+
+	annotation PBI_Id = 61e409a248b056bcbf47c06c7118e8e9
+

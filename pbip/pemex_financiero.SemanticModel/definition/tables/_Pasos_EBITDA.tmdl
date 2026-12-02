@@ -1,0 +1,30 @@
+/// Pasos de la cascada 'Composición del EBITDA' de 02 (tabla auxiliar de presentacion).
+table _Pasos_EBITDA
+	lineageTag: e9df6e9e-251e-5115-9499-4956a55c4cdf
+
+	column Indicador
+		dataType: string
+		lineageTag: a20c63d3-92a2-5e2d-9765-f0df671b0f60
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Indicador]
+		sortByColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Orden
+		dataType: int64
+		isHidden
+		lineageTag: 568fe2e4-2a8c-5596-bf3a-15cfa755d41b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Orden]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Pasos_EBITDA = calculated
+		mode: import
+		source = DATATABLE ( "Indicador", STRING, "Orden", INTEGER, { { "Resultado neto", 1 }, { "+ Costo financiero", 2 }, { "+ Depreciación y amortización", 3 }, { "+ Derechos, impuestos y otros (neto)", 4 } } )
+
+	annotation PBI_Id = 7a253ebfa61b50c79588f771ee856e8b
+

@@ -1,0 +1,65 @@
+/// Catalogo de conceptos financieros con nombre en espanol, estado financiero, tipo y orden.
+table dim_concepto
+	lineageTag: 667c1060-1956-50ca-84fc-1792157de348
+
+	/// Clave del concepto.
+	column Concepto
+		dataType: string
+		isHidden
+		lineageTag: 353953b5-38ba-5ae6-b61c-e3ac16d9a065
+		summarizeBy: none
+		sourceColumn: Concepto
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Nombre en espanol.
+	column Nombre
+		dataType: string
+		lineageTag: 8e85e858-b4f2-5c02-b7f0-3b68620aeb99
+		summarizeBy: none
+		sourceColumn: Nombre
+		sortByColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Resultados, Balance o Flujo de efectivo.
+	column Estado
+		dataType: string
+		lineageTag: 92aea196-be12-5cd3-a646-080676869d91
+		summarizeBy: none
+		sourceColumn: Estado
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Periodo o Saldo.
+	column Tipo
+		dataType: string
+		lineageTag: 8346742f-c253-5ecf-82ed-a009477ab246
+		summarizeBy: none
+		sourceColumn: Tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Orden de presentacion.
+	column Orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a587f3a3-2065-5061-a478-8c8d3c7e5007
+		summarizeBy: none
+		sourceColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_concepto = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(RutaDatos & "\dim_concepto.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"Concepto", type text}, {"Nombre", type text}, {"Estado", type text}, {"Tipo", type text}, {"Orden", Int64.Type}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,572 @@
+anio,concepto,nombre,nivel,valor,preliminar,unidad,mult,fuente,archivo
+2019,ProdPEPConSocios,Total Hidrocarburos líquidos de PEP (con socios),2,1700.698234,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdPEPConSocios,Total Hidrocarburos líquidos de PEP (con socios),2,1705.36446,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdPEPConSocios,Total Hidrocarburos líquidos de PEP (con socios),2,1756.409723,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdPEPConSocios,Total Hidrocarburos líquidos de PEP (con socios),2,1784.584471,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdPEPConSocios,Total Hidrocarburos líquidos de PEP (con socios),2,1875.380798,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdPEPConSocios,Total Hidrocarburos líquidos de PEP (con socios),2,1759.045264,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdPEPConSocios,Total Hidrocarburos líquidos de PEP (con socios),2,1635.485713,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdPEPConSocios,Total Hidrocarburos líquidos de PEP (con socios),2,1373.820869,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ProdPesado,Pesado,5,1061.344574,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdPesado,Pesado,5,1039.222495,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdPesado,Pesado,5,1002.134017,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdPesado,Pesado,5,933.979833,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdPesado,Pesado,5,970.017991,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdPesado,Pesado,5,921.715768,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdPesado,Pesado,5,816.566351,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdPesado,Pesado,5,678.003953,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ProdLigero,Ligero,5,482.327121,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdLigero,Ligero,5,468.738237,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdLigero,Ligero,5,531.617789,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdLigero,Ligero,5,502.524631,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdLigero,Ligero,5,461.180088,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdLigero,Ligero,5,423.559721,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdLigero,Ligero,5,397.485251,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdLigero,Ligero,5,327.75365,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ProdSuperligero,Superligero,5,157.02654,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdSuperligero,Superligero,5,197.417716,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdSuperligero,Superligero,5,222.658185,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdSuperligero,Superligero,5,348.080007,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdSuperligero,Superligero,5,444.182719,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdSuperligero,Superligero,5,413.769775,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdSuperligero,Superligero,5,421.434111,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdSuperligero,Superligero,5,368.063266,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ProdMarinas,Marinas,4,1384.837681,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdMarinas,Marinas,4,1373.151515,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdMarinas,Marinas,4,1368.987944,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdMarinas,Marinas,4,1285.335139,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdMarinas,Marinas,4,1232.034881,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdMarinas,Marinas,4,1139.572062,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdMarinas,Marinas,4,1045.275224,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdMarinas,Marinas,4,861.777652,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ProdSur,Sur,4,220.778421,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdSur,Sur,4,243.130562,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdSur,Sur,4,287.590384,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdSur,Sur,4,395.619673,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdSur,Sur,4,533.062189,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdSur,Sur,4,490.597762,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdSur,Sur,4,442.322583,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdSur,Sur,4,354.336411,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ProdNorte,Norte,4,95.082132,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdNorte,Norte,4,89.082383,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdNorte,Norte,4,99.831396,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdNorte,Norte,4,103.629659,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdNorte,Norte,4,110.283728,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdNorte,Norte,4,128.87544,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdNorte,Norte,4,147.887906,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdNorte,Norte,4,157.706806,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ProdPEPSinSocios,Total Hidrocarburos Líquidos de PEP (sin socios),2,1683.763651,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdPEPSinSocios,Total Hidrocarburos Líquidos de PEP (sin socios),2,1686.329713,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdPEPSinSocios,Total Hidrocarburos Líquidos de PEP (sin socios),2,1735.668847,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdPEPSinSocios,Total Hidrocarburos Líquidos de PEP (sin socios),2,1764.168312,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdPEPSinSocios,Total Hidrocarburos Líquidos de PEP (sin socios),2,1854.773792,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdPEPSinSocios,Total Hidrocarburos Líquidos de PEP (sin socios),2,1741.063152,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdPEPSinSocios,Total Hidrocarburos Líquidos de PEP (sin socios),2,1618.541353,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdPEPSinSocios,Total Hidrocarburos Líquidos de PEP (sin socios),2,1358.847,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ProdPTRI,Hidrocarburos Líquidos de plantas de Pemex Transformación Industrial (PTRI),2,218.617054,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdPTRI,Hidrocarburos Líquidos de plantas de Pemex Transformación Industrial (PTRI),2,206.29404,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdPTRI,Hidrocarburos Líquidos de plantas de Pemex Transformación Industrial (PTRI),2,168.9599,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdPTRI,Hidrocarburos Líquidos de plantas de Pemex Transformación Industrial (PTRI),2,159.174501,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdPTRI,Hidrocarburos Líquidos de plantas de Pemex Transformación Industrial (PTRI),2,164.701231,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdPTRI,Hidrocarburos Líquidos de plantas de Pemex Transformación Industrial (PTRI),2,149.475114,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdPTRI,Hidrocarburos Líquidos de plantas de Pemex Transformación Industrial (PTRI),2,123.91529,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdPTRI,Hidrocarburos Líquidos de plantas de Pemex Transformación Industrial (PTRI),2,100.641851,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ProdPemexTotal,Total Hidrocarburos Líquidos de PEMEX (PEP + PTRI),0,1919.315288,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2020,ProdPemexTotal,Total Hidrocarburos Líquidos de PEMEX (PEP + PTRI),0,1911.6585,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2021,ProdPemexTotal,Total Hidrocarburos Líquidos de PEMEX (PEP + PTRI),0,1925.369624,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2022,ProdPemexTotal,Total Hidrocarburos Líquidos de PEMEX (PEP + PTRI),0,1943.758972,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2023,ProdPemexTotal,Total Hidrocarburos Líquidos de PEMEX (PEP + PTRI),0,2040.082029,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2024,ProdPemexTotal,Total Hidrocarburos Líquidos de PEMEX (PEP + PTRI),0,1908.520378,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2025,ProdPemexTotal,Total Hidrocarburos Líquidos de PEMEX (PEP + PTRI),0,1759.401003,no,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2026,ProdPemexTotal,Total Hidrocarburos Líquidos de PEMEX (PEP + PTRI),0,1474.462719,si,mbd,1,Pemex BDI INDI01,dhkkkrxvgu_INDI01_01122026_01_59.csv
+2019,ElabElaboracionTotal,Elaboración total,0,725.969145,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2020,ElabElaboracionTotal,Elaboración total,0,691.435661,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2021,ElabElaboracionTotal,Elaboración total,0,806.156268,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2022,ElabElaboracionTotal,Elaboración total,0,915.007794,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2023,ElabElaboracionTotal,Elaboración total,0,896.601125,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2024,ElabElaboracionTotal,Elaboración total,0,996.788374,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2025,ElabElaboracionTotal,Elaboración total,0,1088.455237,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2026,ElabElaboracionTotal,Elaboración total,0,997.208014,si,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2019,ElabGasLicuado,Gas licuado,1,107.553487,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2020,ElabGasLicuado,Gas licuado,1,100.460168,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2021,ElabGasLicuado,Gas licuado,1,92.151488,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2022,ElabGasLicuado,Gas licuado,1,92.217157,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2023,ElabGasLicuado,Gas licuado,1,102.335443,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2024,ElabGasLicuado,Gas licuado,1,95.547279,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2025,ElabGasLicuado,Gas licuado,1,81.433927,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2026,ElabGasLicuado,Gas licuado,1,68.027882,si,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2019,ElabGasolinas,Gasolinas,1,203.539593,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2020,ElabGasolinas,Gasolinas,1,185.602388,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2021,ElabGasolinas,Gasolinas,1,232.856401,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2022,ElabGasolinas,Gasolinas,1,271.045938,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2023,ElabGasolinas,Gasolinas,1,252.366347,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2024,ElabGasolinas,Gasolinas,1,290.293287,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2025,ElabGasolinas,Gasolinas,1,356.323469,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2026,ElabGasolinas,Gasolinas,1,330.76895,si,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2019,ElabQuerosenos,Querosenos,1,29.008616,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2020,ElabQuerosenos,Querosenos,1,17.495205,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2021,ElabQuerosenos,Querosenos,1,28.421257,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2022,ElabQuerosenos,Querosenos,1,33.067813,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2023,ElabQuerosenos,Querosenos,1,36.294685,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2024,ElabQuerosenos,Querosenos,1,33.525705,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2025,ElabQuerosenos,Querosenos,1,43.171538,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2026,ElabQuerosenos,Querosenos,1,36.219422,si,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2019,ElabDiesel,Diesel,1,130.278684,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2020,ElabDiesel,Diesel,1,113.604988,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2021,ElabDiesel,Diesel,1,117.671693,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2022,ElabDiesel,Diesel,1,146.362377,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2023,ElabDiesel,Diesel,1,134.832531,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2024,ElabDiesel,Diesel,1,179.97401,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2025,ElabDiesel,Diesel,1,227.802821,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2026,ElabDiesel,Diesel,1,232.877583,si,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2019,ElabCombustoleo,Combustóleo,1,149.81458,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2020,ElabCombustoleo,Combustóleo,1,176.039625,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2021,ElabCombustoleo,Combustóleo,1,244.274318,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2022,ElabCombustoleo,Combustóleo,1,258.277963,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2023,ElabCombustoleo,Combustóleo,1,260.285473,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2024,ElabCombustoleo,Combustóleo,1,271.414535,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2025,ElabCombustoleo,Combustóleo,1,208.211895,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2026,ElabCombustoleo,Combustóleo,1,154.736245,si,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2019,ElabOtros,Otros,1,105.774186,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2020,ElabOtros,Otros,1,98.233287,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2021,ElabOtros,Otros,1,90.78111,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2022,ElabOtros,Otros,1,114.036546,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2023,ElabOtros,Otros,1,110.486647,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2024,ElabOtros,Otros,1,126.033558,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2025,ElabOtros,Otros,1,171.511587,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2026,ElabOtros,Otros,1,174.577932,si,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2019,ElabTotalDisponible,Total disponible,0,735.506779,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2020,ElabTotalDisponible,Total disponible,0,703.611537,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2021,ElabTotalDisponible,Total disponible,0,816.458965,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2022,ElabTotalDisponible,Total disponible,0,929.645655,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2023,ElabTotalDisponible,Total disponible,0,926.755981,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2024,ElabTotalDisponible,Total disponible,0,1026.730301,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2025,ElabTotalDisponible,Total disponible,0,1122.414994,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2026,ElabTotalDisponible,Total disponible,0,1030.931698,si,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2019,ElabGasolinasDisponibles,Gasolinas disponibles,1,213.077227,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2020,ElabGasolinasDisponibles,Gasolinas disponibles,1,197.778264,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2021,ElabGasolinasDisponibles,Gasolinas disponibles,1,243.159099,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2022,ElabGasolinasDisponibles,Gasolinas disponibles,1,285.683799,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2023,ElabGasolinasDisponibles,Gasolinas disponibles,1,282.521203,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2024,ElabGasolinasDisponibles,Gasolinas disponibles,1,320.235214,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2025,ElabGasolinasDisponibles,Gasolinas disponibles,1,390.283226,no,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2026,ElabGasolinasDisponibles,Gasolinas disponibles,1,364.492634,si,mbd,1,Pemex BDI INDI04,hfzmubrlxt_INDI04_01122026_03_40.csv
+2019,VentaVolTotalProductosPetroliferos,Total productos petrolíferos,0,1363.84528,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolTotalProductosPetroliferos,Total productos petrolíferos,0,1064.291384,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolTotalProductosPetroliferos,Total productos petrolíferos,0,1105.413814,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolTotalProductosPetroliferos,Total productos petrolíferos,0,1323.353824,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolTotalProductosPetroliferos,Total productos petrolíferos,0,1312.682199,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolTotalProductosPetroliferos,Total productos petrolíferos,0,1315.586283,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolTotalProductosPetroliferos,Total productos petrolíferos,0,1303.774548,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolTotalProductosPetroliferos,Total productos petrolíferos,0,1185.988585,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolGasLicuado,Gas licuado,1,151.448884,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolGasLicuado,Gas licuado,1,145.367721,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolGasLicuado,Gas licuado,1,152.081269,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolGasLicuado,Gas licuado,1,159.373775,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolGasLicuado,Gas licuado,1,166.349585,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolGasLicuado,Gas licuado,1,164.063501,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolGasLicuado,Gas licuado,1,145.823264,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolGasLicuado,Gas licuado,1,116.53145,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolGasolinasAutomotrices,Gasolinas automotrices,1,720.176609,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolGasolinasAutomotrices,Gasolinas automotrices,1,571.215721,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolGasolinasAutomotrices,Gasolinas automotrices,1,574.874338,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolGasolinasAutomotrices,Gasolinas automotrices,1,670.498946,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolGasolinasAutomotrices,Gasolinas automotrices,1,653.090957,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolGasolinasAutomotrices,Gasolinas automotrices,1,667.716111,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolGasolinasAutomotrices,Gasolinas automotrices,1,673.571107,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolGasolinasAutomotrices,Gasolinas automotrices,1,616.487916,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolPemexMagna,Pemex Magna,2,607.482917,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolPemexMagna,Pemex Magna,2,435.037441,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolPemexMagna,Pemex Magna,2,451.603828,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolPemexMagna,Pemex Magna,2,549.53997,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolPemexMagna,Pemex Magna,2,531.227137,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolPemexMagna,Pemex Magna,2,525.4808,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolPemexMagna,Pemex Magna,2,516.857699,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolPemexMagna,Pemex Magna,2,498.63306,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolPemexPremium,Pemex Premium,2,112.693692,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolPemexPremium,Pemex Premium,2,136.17828,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolPemexPremium,Pemex Premium,2,123.270509,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolPemexPremium,Pemex Premium,2,120.958976,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolPemexPremium,Pemex Premium,2,121.863821,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolPemexPremium,Pemex Premium,2,142.235311,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolPemexPremium,Pemex Premium,2,156.713408,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolPemexPremium,Pemex Premium,2,117.854856,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolTurbosina,Turbosina,1,83.332791,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolTurbosina,Turbosina,1,38.86681,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolTurbosina,Turbosina,1,61.996975,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolTurbosina,Turbosina,1,87.606423,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolTurbosina,Turbosina,1,90.529753,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolTurbosina,Turbosina,1,92.892558,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolTurbosina,Turbosina,1,95.491044,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolTurbosina,Turbosina,1,77.867524,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolPemexDiesel,Pemex Diesel,1,256.866957,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolPemexDiesel,Pemex Diesel,1,192.681105,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolPemexDiesel,Pemex Diesel,1,178.335145,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolPemexDiesel,Pemex Diesel,1,266.161979,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolPemexDiesel,Pemex Diesel,1,248.606246,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolPemexDiesel,Pemex Diesel,1,255.385761,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolPemexDiesel,Pemex Diesel,1,247.992444,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolPemexDiesel,Pemex Diesel,1,247.649077,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolDieselDesulfurado,Diesel desulfurado,1,36.292167,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolDieselDesulfurado,Diesel desulfurado,1,24.792362,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolDieselDesulfurado,Diesel desulfurado,1,27.702787,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolDieselDesulfurado,Diesel desulfurado,1,38.046841,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolDieselDesulfurado,Diesel desulfurado,1,38.237565,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolDieselDesulfurado,Diesel desulfurado,1,33.78078,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolDieselDesulfurado,Diesel desulfurado,1,27.629724,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolDieselDesulfurado,Diesel desulfurado,1,27.443385,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolCombustoleo,Combustóleo,1,76.490921,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolCombustoleo,Combustóleo,1,55.213003,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolCombustoleo,Combustóleo,1,78.139071,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolCombustoleo,Combustóleo,1,68.276956,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolCombustoleo,Combustóleo,1,74.848465,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolCombustoleo,Combustóleo,1,59.091719,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolCombustoleo,Combustóleo,1,60.449696,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolCombustoleo,Combustóleo,1,48.110957,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolAsfaltos,Asfaltos,1,9.506009,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolAsfaltos,Asfaltos,1,8.469135,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolAsfaltos,Asfaltos,1,9.630567,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolAsfaltos,Asfaltos,1,10.705222,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolAsfaltos,Asfaltos,1,12.242281,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolAsfaltos,Asfaltos,1,12.550743,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolAsfaltos,Asfaltos,1,12.247122,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolAsfaltos,Asfaltos,1,12.200374,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolOtrosPetroliferos,Otros petrolíferos,1,29.730942,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolOtrosPetroliferos,Otros petrolíferos,1,27.685528,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolOtrosPetroliferos,Otros petrolíferos,1,22.653663,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolOtrosPetroliferos,Otros petrolíferos,1,22.683682,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolOtrosPetroliferos,Otros petrolíferos,1,28.777347,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolOtrosPetroliferos,Otros petrolíferos,1,30.10511,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolOtrosPetroliferos,Otros petrolíferos,1,40.570146,no,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolOtrosPetroliferos,Otros petrolíferos,1,39.697901,si,mbd,1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaVolGasNatural,Gas natural,0,1604.410356,no,sin unidad en el archivo (nota 3),1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2020,VentaVolGasNatural,Gas natural,0,1312.600573,no,sin unidad en el archivo (nota 3),1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2021,VentaVolGasNatural,Gas natural,0,1170.511918,no,sin unidad en el archivo (nota 3),1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2022,VentaVolGasNatural,Gas natural,0,1125.464295,no,sin unidad en el archivo (nota 3),1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2023,VentaVolGasNatural,Gas natural,0,1184.35703,no,sin unidad en el archivo (nota 3),1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2024,VentaVolGasNatural,Gas natural,0,1335.509699,no,sin unidad en el archivo (nota 3),1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2025,VentaVolGasNatural,Gas natural,0,1225.603311,no,sin unidad en el archivo (nota 3),1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2026,VentaVolGasNatural,Gas natural,0,1006.016039,si,sin unidad en el archivo (nota 3),1,Pemex BDI INDI05,hfzmubrlxt_INDI05_01122026_03_41.csv
+2019,VentaValTotalProductosPetroliferos,Total productos petrolíferos,0,769836.588618,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValTotalProductosPetroliferos,Total productos petrolíferos,0,461694.619549,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValTotalProductosPetroliferos,Total productos petrolíferos,0,679635.083654,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValTotalProductosPetroliferos,Total productos petrolíferos,0,1103327.966715,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValTotalProductosPetroliferos,Total productos petrolíferos,0,866530.734874,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValTotalProductosPetroliferos,Total productos petrolíferos,0,836852.243192,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValTotalProductosPetroliferos,Total productos petrolíferos,0,819533.693269,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValTotalProductosPetroliferos,Total productos petrolíferos,0,905326.559421,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValGasLicuado,Gas licuado,1,32541.943293,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValGasLicuado,Gas licuado,1,31094.231099,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValGasLicuado,Gas licuado,1,60108.704735,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValGasLicuado,Gas licuado,1,67683.244495,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValGasLicuado,Gas licuado,1,43920.152654,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValGasLicuado,Gas licuado,1,48057.397876,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValGasLicuado,Gas licuado,1,47624.3484,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValGasLicuado,Gas licuado,1,33848.732829,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValGasolinasAutomotrices,Gasolinas automotrices,1,449558.148986,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValGasolinasAutomotrices,Gasolinas automotrices,1,284914.841519,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValGasolinasAutomotrices,Gasolinas automotrices,1,410997.035941,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValGasolinasAutomotrices,Gasolinas automotrices,1,605608.118627,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValGasolinasAutomotrices,Gasolinas automotrices,1,489964.860026,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValGasolinasAutomotrices,Gasolinas automotrices,1,479786.710808,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValGasolinasAutomotrices,Gasolinas automotrices,1,473737.84008,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValGasolinasAutomotrices,Gasolinas automotrices,1,485730.47801,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValPemexMagna,Pemex Magna,2,374020.153802,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValPemexMagna,Pemex Magna,2,212256.787438,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValPemexMagna,Pemex Magna,2,319238.940462,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValPemexMagna,Pemex Magna,2,488685.074771,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValPemexMagna,Pemex Magna,2,391255.673123,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValPemexMagna,Pemex Magna,2,369530.722511,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValPemexMagna,Pemex Magna,2,351319.514391,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValPemexMagna,Pemex Magna,2,375745.744337,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValPemexPremium,Pemex Premium,2,75537.995184,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValPemexPremium,Pemex Premium,2,72658.054081,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValPemexPremium,Pemex Premium,2,91758.095478,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValPemexPremium,Pemex Premium,2,116923.043855,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValPemexPremium,Pemex Premium,2,98709.186903,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValPemexPremium,Pemex Premium,2,110255.988297,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValPemexPremium,Pemex Premium,2,122418.325688,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValPemexPremium,Pemex Premium,2,109984.733674,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValTurbosina,Turbosina,1,55716.370141,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValTurbosina,Turbosina,1,20156.514279,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValTurbosina,Turbosina,1,41478.43249,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValTurbosina,Turbosina,1,96985.198163,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValTurbosina,Turbosina,1,74075.963037,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValTurbosina,Turbosina,1,68575.654685,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValTurbosina,Turbosina,1,68191.331509,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValTurbosina,Turbosina,1,77011.252303,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValPemexDiesel,Pemex Diesel,1,171405.905556,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValPemexDiesel,Pemex Diesel,1,98160.799202,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValPemexDiesel,Pemex Diesel,1,121651.842022,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValPemexDiesel,Pemex Diesel,1,263616.465142,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValPemexDiesel,Pemex Diesel,1,195988.143322,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValPemexDiesel,Pemex Diesel,1,184284.409884,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValPemexDiesel,Pemex Diesel,1,180958.491774,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValPemexDiesel,Pemex Diesel,1,251856.062561,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValDieselDesulfurado,Diesel desulfurado,1,23659.740639,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValDieselDesulfurado,Diesel desulfurado,1,12455.122976,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValDieselDesulfurado,Diesel desulfurado,1,18754.514344,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValDieselDesulfurado,Diesel desulfurado,1,37655.773062,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValDieselDesulfurado,Diesel desulfurado,1,30045.866749,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValDieselDesulfurado,Diesel desulfurado,1,24500.69558,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValDieselDesulfurado,Diesel desulfurado,1,19829.850753,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValDieselDesulfurado,Diesel desulfurado,1,28685.090503,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValCombustoleo,Combustóleo,1,28789.792425,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValCombustoleo,Combustóleo,1,9139.538696,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValCombustoleo,Combustóleo,1,19348.166097,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValCombustoleo,Combustóleo,1,21207.744331,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValCombustoleo,Combustóleo,1,22418.145634,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValCombustoleo,Combustóleo,1,21609.074103,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValCombustoleo,Combustóleo,1,18990.280258,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValCombustoleo,Combustóleo,1,17966.058028,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValAsfaltos,Asfaltos,1,6058.303203,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValAsfaltos,Asfaltos,1,4569.925393,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValAsfaltos,Asfaltos,1,5447.557478,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValAsfaltos,Asfaltos,1,7949.576672,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValAsfaltos,Asfaltos,1,6741.078499,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValAsfaltos,Asfaltos,1,7359.705667,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValAsfaltos,Asfaltos,1,6879.007566,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValAsfaltos,Asfaltos,1,6756.134551,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValOtrosPetroliferos,Otros petrolíferos,1,2106.384375,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValOtrosPetroliferos,Otros petrolíferos,1,1203.646385,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValOtrosPetroliferos,Otros petrolíferos,1,1848.830548,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValOtrosPetroliferos,Otros petrolíferos,1,2621.846224,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValOtrosPetroliferos,Otros petrolíferos,1,3376.524952,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValOtrosPetroliferos,Otros petrolíferos,1,2678.594589,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValOtrosPetroliferos,Otros petrolíferos,1,3322.54293,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValOtrosPetroliferos,Otros petrolíferos,1,3472.750636,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,VentaValGasNatural,Gas natural,0,41735.527397,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2020,VentaValGasNatural,Gas natural,0,31854.280302,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2021,VentaValGasNatural,Gas natural,0,58188.25717,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2022,VentaValGasNatural,Gas natural,0,61130.601403,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2023,VentaValGasNatural,Gas natural,0,28219.044608,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2024,VentaValGasNatural,Gas natural,0,28013.453934,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2025,VentaValGasNatural,Gas natural,0,37826.222784,no,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2026,VentaValGasNatural,Gas natural,0,27483.827639,si,MXN,1000000,Pemex BDI INDI06,hfzmubrlxt_INDI06_01122026_03_42.csv
+2019,ExpVolTotal,Total,0,1103.333953,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2020,ExpVolTotal,Total,0,1119.880921,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2021,ExpVolTotal,Total,0,1018.3106,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2022,ExpVolTotal,Total,0,953.209877,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2023,ExpVolTotal,Total,0,1032.798132,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2024,ExpVolTotal,Total,0,806.126765,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2025,ExpVolTotal,Total,0,580.6208,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2026,ExpVolTotal,Total,0,347.655967,si,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2019,ExpVolIstmo,Istmo,1,4.086967,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2020,ExpVolIstmo,Istmo,1,139.642683,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2021,ExpVolIstmo,Istmo,1,181.38086,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2022,ExpVolIstmo,Istmo,1,289.461148,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2023,ExpVolIstmo,Istmo,1,420.49551,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2024,ExpVolIstmo,Istmo,1,231.414197,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2025,ExpVolIstmo,Istmo,1,114.798827,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2026,ExpVolIstmo,Istmo,1,81.112693,si,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2019,ExpVolMaya,Maya,1,1099.246986,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2020,ExpVolMaya,Maya,1,980.238238,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2021,ExpVolMaya,Maya,1,836.92974,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2022,ExpVolMaya,Maya,1,663.748729,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2023,ExpVolMaya,Maya,1,588.758227,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2024,ExpVolMaya,Maya,1,477.028019,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2025,ExpVolMaya,Maya,1,377.255477,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2026,ExpVolMaya,Maya,1,218.654115,si,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2023,ExpVolOlmeca,Olmeca,1,15.401118,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2024,ExpVolOlmeca,Olmeca,1,42.614918,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2025,ExpVolOlmeca,Olmeca,1,74.308488,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2026,ExpVolOlmeca,Olmeca,1,47.889159,si,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2023,ExpVolZapoteco,Zapoteco,1,8.143277,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2024,ExpVolZapoteco,Zapoteco,1,55.069631,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2025,ExpVolZapoteco,Zapoteco,1,14.258008,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2019,ExpVolAmerica,América,1,609.231058,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2020,ExpVolAmerica,América,1,659.624456,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2021,ExpVolAmerica,América,1,578.843408,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2022,ExpVolAmerica,América,1,637.923282,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2023,ExpVolAmerica,América,1,719.501225,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2024,ExpVolAmerica,América,1,459.723989,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2025,ExpVolAmerica,América,1,343.833981,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2026,ExpVolAmerica,América,1,162.836616,si,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2019,ExpVolEuropa,Europa,1,181.793633,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2020,ExpVolEuropa,Europa,1,162.752803,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2021,ExpVolEuropa,Europa,1,141.922312,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2022,ExpVolEuropa,Europa,1,112.978085,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2023,ExpVolEuropa,Europa,1,140.134107,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2024,ExpVolEuropa,Europa,1,176.734888,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2025,ExpVolEuropa,Europa,1,157.10086,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2026,ExpVolEuropa,Europa,1,125.480688,si,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2019,ExpVolLejanoOriente,Lejano Oriente,1,312.309263,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2020,ExpVolLejanoOriente,Lejano Oriente,1,297.503661,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2021,ExpVolLejanoOriente,Lejano Oriente,1,297.544879,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2022,ExpVolLejanoOriente,Lejano Oriente,1,202.30851,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2023,ExpVolLejanoOriente,Lejano Oriente,1,173.1628,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2024,ExpVolLejanoOriente,Lejano Oriente,1,169.667888,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2025,ExpVolLejanoOriente,Lejano Oriente,1,79.685959,no,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2026,ExpVolLejanoOriente,Lejano Oriente,1,59.338663,si,mbd,1,Pemex BDI INDI07,hfzmubrlxt_INDI07_01122026_03_42.csv
+2019,ExpValTotal,Total,0,22361.362531,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2020,ExpValTotal,Total,0,14855.017296,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2021,ExpValTotal,Total,0,24448.341824,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2022,ExpValTotal,Total,0,31047.495157,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2023,ExpValTotal,Total,0,26753.914335,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2024,ExpValTotal,Total,0,20819.755326,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2025,ExpValTotal,Total,0,12951.063399,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2026,ExpValTotal,Total,0,10582.370041,si,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2019,ExpValIstmo,Istmo,1,85.205067,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2020,ExpValIstmo,Istmo,1,1921.464806,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2021,ExpValIstmo,Istmo,1,4464.781249,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2022,ExpValIstmo,Istmo,1,9724.633199,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2023,ExpValIstmo,Istmo,1,11135.290577,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2024,ExpValIstmo,Istmo,1,6221.123236,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2025,ExpValIstmo,Istmo,1,2682.798843,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2026,ExpValIstmo,Istmo,1,2572.373591,si,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2019,ExpValMaya,Maya,1,22276.157465,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2020,ExpValMaya,Maya,1,12933.55249,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2021,ExpValMaya,Maya,1,19983.560575,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2022,ExpValMaya,Maya,1,21322.861957,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2023,ExpValMaya,Maya,1,14930.710341,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2024,ExpValMaya,Maya,1,12009.470246,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2025,ExpValMaya,Maya,1,8232.18969,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2026,ExpValMaya,Maya,1,6435.412948,si,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2023,ExpValOlmeca,Olmeca,1,456.3899,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2024,ExpValOlmeca,Olmeca,1,1123.902485,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2025,ExpValOlmeca,Olmeca,1,1698.253505,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2026,ExpValOlmeca,Olmeca,1,1574.583502,si,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2023,ExpValZapoteco,Zapoteco,1,231.523516,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2024,ExpValZapoteco,Zapoteco,1,1465.25936,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2025,ExpValZapoteco,Zapoteco,1,337.821361,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2019,ExpValAmerica,América,1,12696.147248,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2020,ExpValAmerica,América,1,8746.87249,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2021,ExpValAmerica,América,1,13609.841167,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2022,ExpValAmerica,América,1,20762.723728,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2023,ExpValAmerica,América,1,18571.572038,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2024,ExpValAmerica,América,1,11876.545778,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2025,ExpValAmerica,América,1,7691.727744,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2026,ExpValAmerica,América,1,4629.865039,si,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2019,ExpValEuropa,Europa,1,3527.226497,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2020,ExpValEuropa,Europa,1,2082.79705,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2021,ExpValEuropa,Europa,1,3339.317621,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2022,ExpValEuropa,Europa,1,3582.632595,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2023,ExpValEuropa,Europa,1,3606.055566,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2024,ExpValEuropa,Europa,1,4567.23459,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2025,ExpValEuropa,Europa,1,3487.586425,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2026,ExpValEuropa,Europa,1,3979.25528,si,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2019,ExpValLejanoOriente,Lejano Oriente,1,6137.988786,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2020,ExpValLejanoOriente,Lejano Oriente,1,4025.347756,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2021,ExpValLejanoOriente,Lejano Oriente,1,7499.183036,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2022,ExpValLejanoOriente,Lejano Oriente,1,6702.138834,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2023,ExpValLejanoOriente,Lejano Oriente,1,4576.286732,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2024,ExpValLejanoOriente,Lejano Oriente,1,4375.974958,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2025,ExpValLejanoOriente,Lejano Oriente,1,1771.74923,no,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2026,ExpValLejanoOriente,Lejano Oriente,1,1973.249722,si,USD,1000000,Pemex BDI INDI08,hfzmubrlxt_INDI08_01122026_03_45.csv
+2019,ExpPrecioTotal,Total,0,55.526259,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2020,ExpPrecioTotal,Total,0,36.242674,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2021,ExpPrecioTotal,Total,0,65.777336,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2022,ExpPrecioTotal,Total,0,89.237043,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2023,ExpPrecioTotal,Total,0,70.970689,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2024,ExpPrecioTotal,Total,0,70.5653,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2025,ExpPrecioTotal,Total,0,61.111082,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2026,ExpPrecioTotal,Total,0,83.395073,si,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2019,ExpPrecioIstmo,Istmo,2,57.117792,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2020,ExpPrecioIstmo,Istmo,2,37.595266,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2021,ExpPrecioIstmo,Istmo,2,67.439736,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2022,ExpPrecioIstmo,Istmo,2,92.042856,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2023,ExpPrecioIstmo,Istmo,2,72.863477,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2024,ExpPrecioIstmo,Istmo,2,73.451001,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2025,ExpPrecioIstmo,Istmo,2,64.02621,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2026,ExpPrecioIstmo,Istmo,2,86.886511,si,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2019,ExpPrecioMaya,Maya,2,55.751225,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2020,ExpPrecioMaya,Maya,2,36.625458,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2021,ExpPrecioMaya,Maya,2,65.51087,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2022,ExpPrecioMaya,Maya,2,88.098668,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2023,ExpPrecioMaya,Maya,2,69.542501,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2024,ExpPrecioMaya,Maya,2,68.873847,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2025,ExpPrecioMaya,Maya,2,59.850433,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2026,ExpPrecioMaya,Maya,2,80.852545,si,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2023,ExpPrecioOlmeca,Olmeca,2,81.187827,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2024,ExpPrecioOlmeca,Olmeca,2,72.058611,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2025,ExpPrecioOlmeca,Olmeca,2,62.613969,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2026,ExpPrecioOlmeca,Olmeca,2,90.081503,si,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2023,ExpPrecioZapoteco,Zapoteco,2,77.893829,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2024,ExpPrecioZapoteco,Zapoteco,2,72.697797,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2025,ExpPrecioZapoteco,Zapoteco,2,64.913553,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2019,ExpPrecioAmerica,América,1,57.094865,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2020,ExpPrecioAmerica,América,1,36.230553,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2021,ExpPrecioAmerica,América,1,64.416793,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2022,ExpPrecioAmerica,América,1,89.170871,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2023,ExpPrecioAmerica,América,1,70.717071,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2024,ExpPrecioAmerica,América,1,70.584915,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2025,ExpPrecioAmerica,América,1,61.288959,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2026,ExpPrecioAmerica,América,1,77.897478,si,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2019,ExpPrecioEuropa,Europa,1,53.157166,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2020,ExpPrecioEuropa,Europa,1,34.965311,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2021,ExpPrecioEuropa,Europa,1,64.463545,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2022,ExpPrecioEuropa,Europa,1,86.879077,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2023,ExpPrecioEuropa,Europa,1,70.501069,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2024,ExpPrecioEuropa,Europa,1,70.607355,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2025,ExpPrecioEuropa,Europa,1,60.820999,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2026,ExpPrecioEuropa,Europa,1,86.882448,si,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2019,ExpPrecioLejanoOriente,Lejano Oriente,1,53.845369,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2020,ExpPrecioLejanoOriente,Lejano Oriente,1,36.968345,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2021,ExpPrecioLejanoOriente,Lejano Oriente,1,69.050783,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2022,ExpPrecioLejanoOriente,Lejano Oriente,1,90.762491,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2023,ExpPrecioLejanoOriente,Lejano Oriente,1,72.404534,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2024,ExpPrecioLejanoOriente,Lejano Oriente,1,70.468348,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2025,ExpPrecioLejanoOriente,Lejano Oriente,1,60.915468,no,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2026,ExpPrecioLejanoOriente,Lejano Oriente,1,91.106933,si,USD/b,1,Pemex BDI INDI09,hfzmubrlxt_INDI09_01122026_03_43.csv
+2019,ImpTotal,Total,0,846.624122,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2020,ImpTotal,Total,0,593.754253,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2021,ImpTotal,Total,0,557.305808,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2022,ImpTotal,Total,0,743.446445,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2023,ImpTotal,Total,0,736.750674,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2024,ImpTotal,Total,0,692.347277,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2025,ImpTotal,Total,0,578.06622,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2026,ImpTotal,Total,0,461.636629,si,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2019,ImpGasLicuado,Gas licuado,1,53.859701,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2020,ImpGasLicuado,Gas licuado,1,53.084612,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2021,ImpGasLicuado,Gas licuado,1,66.910799,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2022,ImpGasLicuado,Gas licuado,1,77.175936,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2023,ImpGasLicuado,Gas licuado,1,76.22238,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2024,ImpGasLicuado,Gas licuado,1,82.01106,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2025,ImpGasLicuado,Gas licuado,1,83.476419,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2026,ImpGasLicuado,Gas licuado,1,56.207287,si,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2019,ImpGasolinas,Gasolinas,1,527.754109,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2020,ImpGasolinas,Gasolinas,1,388.70933,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2021,ImpGasolinas,Gasolinas,1,341.438537,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2022,ImpGasolinas,Gasolinas,1,422.006488,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2023,ImpGasolinas,Gasolinas,1,419.43501,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2024,ImpGasolinas,Gasolinas,1,397.811823,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2025,ImpGasolinas,Gasolinas,1,337.594225,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2026,ImpGasolinas,Gasolinas,1,279.673016,si,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2019,ImpDiesel,Diesel,1,178.095229,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2020,ImpDiesel,Diesel,1,114.154659,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2021,ImpDiesel,Diesel,1,102.576402,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2022,ImpDiesel,Diesel,1,175.122964,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2023,ImpDiesel,Diesel,1,173.641237,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2024,ImpDiesel,Diesel,1,137.492978,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2025,ImpDiesel,Diesel,1,81.177517,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2026,ImpDiesel,Diesel,1,68.000982,si,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2019,ImpCombustoleo,Combustóleo,1,12.246836,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2020,ImpCombustoleo,Combustóleo,1,4.263807,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2023,ImpCombustoleo,Combustóleo,1,0.456945,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2024,ImpCombustoleo,Combustóleo,1,0.600167,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2025,ImpCombustoleo,Combustóleo,1,4.110337,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2026,ImpCombustoleo,Combustóleo,1,3.439447,si,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2019,ImpOtros,Otros,1,74.668247,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2020,ImpOtros,Otros,1,33.541845,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2021,ImpOtros,Otros,1,46.380069,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2022,ImpOtros,Otros,1,69.141058,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2023,ImpOtros,Otros,1,67.45572,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2024,ImpOtros,Otros,1,74.440698,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2025,ImpOtros,Otros,1,71.988987,no,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2026,ImpOtros,Otros,1,54.5087,si,mbd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2019,ImpGasNatural,Gas natural,0,966.627554,no,MMpcd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2020,ImpGasNatural,Gas natural,0,853.059515,no,MMpcd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2021,ImpGasNatural,Gas natural,0,904.595531,no,MMpcd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2022,ImpGasNatural,Gas natural,0,532.100101,no,MMpcd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2023,ImpGasNatural,Gas natural,0,463.420402,no,MMpcd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2024,ImpGasNatural,Gas natural,0,737.747392,no,MMpcd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2025,ImpGasNatural,Gas natural,0,843.119923,no,MMpcd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2026,ImpGasNatural,Gas natural,0,742.788065,si,MMpcd,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2019,ImpPetroquimicos,Petroquímicos,0,881.278787,no,Mt,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2020,ImpPetroquimicos,Petroquímicos,0,385.963712,no,Mt,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2021,ImpPetroquimicos,Petroquímicos,0,349.223167,no,Mt,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2022,ImpPetroquimicos,Petroquímicos,0,373.867457,no,Mt,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2023,ImpPetroquimicos,Petroquímicos,0,452.712204,no,Mt,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2024,ImpPetroquimicos,Petroquímicos,0,145.652947,no,Mt,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2025,ImpPetroquimicos,Petroquímicos,0,105.160275,no,Mt,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv
+2026,ImpPetroquimicos,Petroquímicos,0,137.956512,si,Mt,1,Pemex BDI INDI12,hfzmubrlxt_INDI12_01122026_03_44.csv

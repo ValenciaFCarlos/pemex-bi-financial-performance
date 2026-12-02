@@ -1,0 +1,75 @@
+/// Definiciones de las tarjetas KPI sin desglose (textos del diccionario_kpis.md). Tabla desconectada; cada página tt_d_* filtra una tarjeta.
+table TT_Def
+	isHidden
+	lineageTag: 0a57b29d-d572-4350-84c7-2b9c1d3f6656
+
+	column Id
+		dataType: string
+		lineageTag: 9b718907-909a-44ff-b874-2489d3ac8d17
+		summarizeBy: none
+		sourceColumn: [Id]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nombre
+		dataType: string
+		lineageTag: 83c07d97-815d-4d1e-94e0-587a06dcc12e
+		summarizeBy: none
+		sourceColumn: [Nombre]
+
+		annotation SummarizationSetBy = Automatic
+
+	column F1
+		dataType: string
+		lineageTag: 253659b1-ce6e-4ff3-b79e-ca27a8a4cbf7
+		summarizeBy: none
+		sourceColumn: [F1]
+
+		annotation SummarizationSetBy = Automatic
+
+	column F2
+		dataType: string
+		lineageTag: 525aaada-f13b-4593-8586-d69e4ae08904
+		summarizeBy: none
+		sourceColumn: [F2]
+
+		annotation SummarizationSetBy = Automatic
+
+	column M1
+		dataType: string
+		lineageTag: ef2132f3-cea6-40af-b412-dd36aed177eb
+		summarizeBy: none
+		sourceColumn: [M1]
+
+		annotation SummarizationSetBy = Automatic
+
+	column M2
+		dataType: string
+		lineageTag: ce773e26-9578-4186-a3b8-7a0f626b3e9a
+		summarizeBy: none
+		sourceColumn: [M2]
+
+		annotation SummarizationSetBy = Automatic
+
+	column S1
+		dataType: string
+		lineageTag: 59661d69-d5f3-4d7f-a8fb-1dc3ad4aec8a
+		summarizeBy: none
+		sourceColumn: [S1]
+
+		annotation SummarizationSetBy = Automatic
+
+	column S2
+		dataType: string
+		lineageTag: ec079921-e6a6-4571-92c0-805dec87a221
+		summarizeBy: none
+		sourceColumn: [S2]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TT_Def = calculated
+		mode: import
+		source = DATATABLE ( "Id", STRING, "Nombre", STRING, "F1", STRING, "F2", STRING, "M1", STRING, "M2", STRING, "S1", STRING, "S2", STRING, { { "res_k1", "Ingresos", "Suma del concepto Revenue del año", "", "Ventas y servicios del año", "", "SEC 20-F y XBRL (Revenue)", "" }, { "res_k2", "EBITDA", "Suma del EBITDA del año (conciliación de Pemex; no es", "medida NIIF)", "Generación operativa antes de depreciación e intereses", "", "Anexos dictaminados de pemex.com (EBITDA)", "" }, { "res_k3", "Margen EBITDA", "EBITDA ÷ Ingresos", "", "Qué parte de cada peso vendido queda como EBITDA", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "res_k5", "Flujo de operación", "Flujo de efectivo de actividades de operación del año", "", "Efectivo generado por la operación", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "res_k6", "Deuda financiera", "Deuda financiera total al cierre del año", "", "Saldo de deuda: principal más intereses devengados", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "res_k7", "Deuda / EBITDA", "Deuda financiera total ÷ EBITDA", "", "Años de EBITDA necesarios para cubrir la deuda", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "res_pa", "Pérdida acumulada 2019-2025", "Suma del resultado neto 2019-2025 (no depende del año)", "", "Pérdida total del periodo; cuenta los ejercicios con", "pérdida", "SEC 20-F y XBRL (ProfitLoss)", "" }, { "ren_k1", "Margen bruto", "Utilidad bruta ÷ Ingresos", "", "Margen después del costo de ventas", "", "SEC 20-F y XBRL (GrossProfit, Revenue)", "" }, { "ren_k2", "Margen operativo", "Rendimiento de operación ÷ Ingresos", "", "Margen después de gastos de operación", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "ren_k3", "Margen EBITDA", "EBITDA ÷ Ingresos", "", "Qué parte de cada peso vendido queda como EBITDA", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "flu_k2", "Flujo de inversión", "Flujo de actividades de inversión (negativo = salida)", "", "Efectivo usado en inversión", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "flu_k3", "Flujo de financiamiento", "Flujo de actividades de financiamiento", "", "Efectivo recibido o pagado por financiamiento, con", "aportaciones del GF", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "flu_k4", "Flujo después de inversión", "Flujo de operación + flujo de inversión", "", "Efectivo que queda de la operación tras invertir", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "inv_k2", "Reinversión", "|Flujo de inversión| ÷ Depreciación y amortización", "", "Cuánto se invierte por cada peso de depreciación", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "inv_k3", "Inversión % de ingresos", "|Flujo de inversión| ÷ Ingresos", "", "Peso de la inversión sobre las ventas", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "inv_k4", "Inversión acumulada 2019-2025", "Suma de la inversión del año 2019-2025 (no depende del", "año)", "Inversión total del periodo", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "bal_k1", "Efectivo", "Efectivo y equivalentes al cierre del año", "", "Caja disponible", "", "SEC 20-F y XBRL (CashAndCashEquivalents)", "" }, { "bal_k2", "Activo circulante", "Activo circulante al cierre del año", "", "Activos convertibles en el corto plazo", "", "SEC 20-F y XBRL (CurrentAssets)", "" }, { "bal_k3", "Pasivo circulante", "Pasivo circulante al cierre del año", "", "Obligaciones de corto plazo", "", "SEC 20-F y XBRL (CurrentLiabilities)", "" }, { "bal_k5", "Capital de trabajo", "Activo circulante − Pasivo circulante", "", "Holgura (o déficit) de corto plazo", "", "SEC 20-F y XBRL", "" }, { "bal_k6", "Patrimonio", "Patrimonio (déficit) total al cierre del año", "", "Valor contable de los activos menos los pasivos", "", "SEC 20-F y XBRL (Equity)", "" }, { "deu_k2", "Deuda / EBITDA", "Deuda financiera total ÷ EBITDA", "", "Años de EBITDA necesarios para cubrir la deuda", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "deu_k3", "Cobertura de intereses", "EBITDA ÷ Costo financiero", "", "Cuántas veces el EBITDA cubre el costo financiero", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "deu_k4", "Costo implícito de la deuda", "Costo financiero ÷ promedio de la deuda de apertura y de", "cierre", "Tasa promedio que implica el costo financiero (2019: n/a)", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "deu_k5", "Costo financiero", "Concepto FinanceCosts del año", "", "Intereses y comisiones de los financiamientos (sin cambios", "ni derivados)", "SEC 20-F y XBRL (FinanceCosts)", "" }, { "rie_r1", "Liquidez: razón circulante", "Activo circulante ÷ Pasivo circulante", "", "Capacidad de pagar el corto plazo; con tendencia y mejor /", "peor año", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "rie_r3", "Cobertura de intereses", "EBITDA ÷ Costo financiero", "", "Capacidad de cubrir el costo financiero; con tendencia y", "mejor / peor año", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "rie_r4", "Patrimonio", "Patrimonio (déficit) total al cierre del año", "", "Valor contable; con tendencia y mejor / peor año", "", "SEC 20-F y XBRL (Equity)", "" }, { "kpi_c1", "TACC EBITDA 2019-2025", "(EBITDA 2025 ÷ EBITDA 2019)^(1/6) − 1; no depende del año", "", "Crecimiento anual compuesto del EBITDA", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "kpi_c2", "TACC deuda 2019-2025", "(Deuda 2025 ÷ Deuda 2019)^(1/6) − 1; no depende del año", "", "Crecimiento anual compuesto de la deuda", "", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "pre_k1", "Ingresos acum. ene-sep 2026", "Ingresos acumulados al último trimestre de 2026 disponible", "", "Ventas de enero a septiembre", "", "Anexos trimestrales 1T26-3T26 de pemex.com (PRELIMINAR)", "" }, { "pre_k2", "Rendimiento de operación acum.", "Rendimiento de operación acumulado al último trimestre de", "2026", "Resultado operativo de enero a septiembre", "", "Anexos trimestrales 1T26-3T26 de pemex.com (PRELIMINAR)", "" }, { "pre_k3", "EBITDA reportado acum.", "EBITDA acumulado reportado por Pemex", "", "EBITDA de enero a septiembre", "", "Anexos trimestrales 1T26-3T26 de pemex.com (PRELIMINAR)", "" }, { "pre_k5", "Flujo de operación acum.", "Flujo de operación acumulado al último trimestre de 2026", "", "Efectivo de la operación de enero a septiembre", "", "Anexos trimestrales 1T26-3T26 de pemex.com (PRELIMINAR)", "" }, { "apo_c1", "Aportación del GF", "Aportación real + movimiento del simulador (mínimo 0)", "", "Aportación real y simulada (simulación, no proyección)", "", "SEC y anexos (AportacionesGF); anexos 2026", "" }, { "apo_c2", "Deuda financiera total", "Deuda real − (aportación simulada − aportación real)", "", "Deuda real y simulada; el movimiento se aplica 1:1 a la", "deuda (supuesto)", "SEC 20-F y XBRL; anexos dictaminados de pemex.com", "" }, { "apo_c3", "Aportación / pagos de principal", "Aportación ÷ pagos de principal de préstamos", "", "Qué parte de los pagos de principal equivale a la", "aportación", "Anexos dictaminados de pemex.com", "" }, { "apo_c4", "Años para pagar la deuda (con GF)", "Deuda ÷ reducción neta media 2019-2025 (pagos − préstamos", "obtenidos)", "Años que tardaría si el patrón se repitiera; no es", "proyección", "Anexos dictaminados de pemex.com", "" }, { "apo_c5", "Años para pagar la deuda (sin GF)", "Deuda ÷ reducción neta media 2019-2025 sin aportaciones", "del GF", "Años que tardaría sin las aportaciones; no es proyección", "", "Anexos dictaminados de pemex.com", "" }, { "apo_c6", "Reducción neta media 2019-2025", "Promedio anual de (pagos de principal − préstamos", "obtenidos)", "Reducción de deuda por flujo de efectivo; no es la", "variación del saldo", "Anexos dictaminados de pemex.com", "" }, { "apo_k1", "Aportaciones GF acumuladas 2019-2025", "Suma de las aportaciones del GF 2019-2025", "", "Total aportado en el periodo", "", "SEC y anexos dictaminados (AportacionesGF)", "" }, { "apo_k2", "Media de aportaciones 2019-2025", "Aportaciones acumuladas 2019-2025 ÷ 7", "", "Aportación anual promedio", "", "SEC y anexos dictaminados (AportacionesGF)", "" }, { "apo_k4", "Aportaciones GF acum. ene-sep 2026", "Aportaciones acumuladas al tercer trimestre de 2026", "", "Aportación del periodo (PRELIMINAR)", "", "Anexos trimestrales 1T26-3T26 de pemex.com (PRELIMINAR)", "" }, { "apo_k5", "Aportaciones / pagos de principal ene-sep 2026", "Aportaciones ÷ pagos de principal acumulados 2026", "", "Cobertura de los pagos de principal en el periodo", "(PRELIMINAR)", "Anexos trimestrales 1T26-3T26 de pemex.com (PRELIMINAR)", "" }, { "apo_renta_card", "Flujo neto Gobierno-Pemex", "Aportaciones del GF − derechos e impuestos a la utilidad", "pagados", "Positivo: Pemex recibió más de lo que pagó; sin juicio de", "mejora", "Dictámenes de Pemex (derechos e impuestos pagados) y", "anexos" } } )
+
+	annotation PBI_Id = f902aeb88a484d85869c7d28f2d3d7c2
+

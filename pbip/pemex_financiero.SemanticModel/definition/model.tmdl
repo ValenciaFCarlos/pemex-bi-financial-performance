@@ -1,0 +1,37 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-MX
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode","MCP-PBIModeling"]
+
+annotation PBI_QueryOrder = ["RutaDatos","fact_anual","fact_trimestral","dim_concepto","fact_renta","fact_operacion","fact_deuda"]
+
+ref expression RutaDatos
+ref table _Medidas
+ref table fact_anual
+ref table fact_trimestral
+ref table dim_concepto
+ref table Dim_Calendar
+ref table _Pasos_Cascada
+ref table _Indicadores_Clave
+ref table _Mejor_Peor
+ref table _Estructura_Costos
+ref table _Pasos_EBITDA
+ref table 'Aportación adicional 2025'
+ref table 'Año simulación'
+ref table TT_Detalle
+ref table TT_Anios
+ref table TT_Segmento
+ref table fact_renta
+ref table fact_operacion
+ref table fact_deuda
+ref table TT_Def
+
+ref cultureInfo es-ES
+

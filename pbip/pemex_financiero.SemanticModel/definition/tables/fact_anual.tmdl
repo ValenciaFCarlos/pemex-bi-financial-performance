@@ -1,0 +1,88 @@
+/// Cifras anuales consolidadas de Pemex 2019-2025 en MXN (pesos completos), una fila por ano y concepto.
+table fact_anual
+	lineageTag: 547b7dad-12cb-56fe-99d6-2454d2d1a4a1
+
+	/// Ano fiscal (calendario).
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 94df5c8c-ff25-5689-a546-b3a5758201ea
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clave del concepto (dim_concepto).
+	column concepto
+		dataType: string
+		isHidden
+		lineageTag: 7e06d0b0-8168-500f-8f89-1b0244ef62b8
+		summarizeBy: none
+		sourceColumn: concepto
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Valor en pesos MXN completos.
+	column valor_mxn
+		dataType: int64
+		formatString: #,0
+		lineageTag: fe4e5c4e-2ae7-533c-aff1-53061679ab5a
+		summarizeBy: none
+		sourceColumn: valor_mxn
+
+		annotation SummarizationSetBy = Automatic
+
+	/// json, htm o anexo 4T25D.
+	column fuente
+		dataType: string
+		lineageTag: dd2c4ee2-ecf5-553e-b8ce-f378f7bafe7f
+		summarizeBy: none
+		sourceColumn: fuente
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Accession SEC, 20-F FY2025 o anexo.
+	column reporte
+		dataType: string
+		lineageTag: 2ceb03c2-caa6-5d2e-806e-a9dcd66aca37
+		summarizeBy: none
+		sourceColumn: reporte
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Fecha de presentacion del reporte (texto; vacia para el anexo).
+	column fecha_presentacion
+		dataType: string
+		lineageTag: aee03982-64d2-507b-a196-24143baf48b0
+		summarizeBy: none
+		sourceColumn: fecha_presentacion
+
+		annotation SummarizationSetBy = Automatic
+
+	/// 31-dic del ano (clave hacia Dim_Calendar).
+	column Fecha
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d86ad82d-8e42-5df9-9329-d9eb42956fe4
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_anual = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(RutaDatos & "\pemex_anual_2019_2025.csv"), [Delimiter = ",", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"anio", Int64.Type}, {"concepto", type text}, {"valor_mxn", Int64.Type}, {"fuente", type text}, {"reporte", type text}, {"fecha_presentacion", type text}}, "en-US"),
+				    #"Filtered Conceptos" = Table.SelectRows(#"Changed Type", each not List.Contains({"Borrowings"}, [concepto])),
+				    #"Added Fecha" = Table.AddColumn(#"Filtered Conceptos", "Fecha", each #date([anio], 12, 31), type date)
+				in
+				    #"Added Fecha"
+
+	annotation PBI_ResultType = Table
+

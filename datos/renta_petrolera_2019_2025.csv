@@ -1,0 +1,104 @@
+anio,concepto,valor_miles_mxn,tipo_dato,documento,ubicacion
+2019,CambiosNeto,86930388,estado de resultados (miles de pesos; costo financiero en negativo),2021_Pemex_EFCD.pdf,Estado consolidado de resultados: resultado financiero
+2019,CostoFinanciero,-132861340,estado de resultados (miles de pesos; costo financiero en negativo),2021_Pemex_EFCD.pdf,Estado consolidado de resultados: resultado financiero
+2019,DEXPH,1049713,pagos,Dictamen Consolidado dic 2019.pdf,Nota de regimen fiscal: Derecho de Exploracion de Hidrocarburos (Pemex Exploracion y Produccion)
+2019,DEXTH,61371269,pagos netos,Dictamen Consolidado dic 2019.pdf,Nota de regimen fiscal: Derecho de Extraccion de Hidrocarburos (Pemex Exploracion y Produccion)
+2019,DUC,343242476,causado,2020_Pemex_EFCD.pdf,Nota de regimen fiscal: Derecho de Utilidad Compartida
+2019,DerechosImpuestosPagados,347515447,pagado (flujo de efectivo),2021_Pemex_EFCD.pdf,Estado de flujo de efectivo y nota de impuestos a la utilidad
+2019,DerivadosFinancieros,-23263923,estado de resultados (miles de pesos; costo financiero en negativo),2021_Pemex_EFCD.pdf,Estado consolidado de resultados: resultado financiero
+2019,GastoNetoPagadoSP,5792623946,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAC"
+2019,ISR,4247998,causado (ISR causado de las entidades sujetas),2021_Pemex_EFCD.pdf,Nota de impuesto sobre la renta: ISR causado
+2019,IngresoFinanciero,29235603,estado de resultados (miles de pesos; costo financiero en negativo),2021_Pemex_EFCD.pdf,Estado consolidado de resultados: resultado financiero
+2019,IngresosPetrolerosGF,431922773,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB2120"
+2019,IngresosPetrolerosSP,955697586,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB21"
+2019,IngresosPresupGF,4006080039,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XNA0101"
+2019,IngresosSectorPublico,5384984276,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB"
+2020,CambiosNeto,-128949304,estado de resultados (miles de pesos; costo financiero en negativo),PetroleosMexicanos_efc 2022.pdf,Estado consolidado de resultados: resultado financiero
+2020,CostoFinanciero,-161765242,estado de resultados (miles de pesos; costo financiero en negativo),PetroleosMexicanos_efc 2022.pdf,Estado consolidado de resultados: resultado financiero
+2020,DEXPH,1068598,causado,2021_Pemex_EFCD.pdf,Nota de regimen fiscal: Derecho de Exploracion de Hidrocarburos (Pemex Exploracion y Produccion)
+2020,DEXTH,37673573,causado,2021_Pemex_EFCD.pdf,Nota de regimen fiscal: Derecho de Extraccion de Hidrocarburos (Pemex Exploracion y Produccion)
+2020,DUC,218912687,causado,2021_Pemex_EFCD.pdf,Nota de regimen fiscal: Derecho de Utilidad Compartida
+2020,DerechosImpuestosPagados,172369522,pagado (flujo de efectivo),PetroleosMexicanos_efc 2022.pdf,Estado de flujo de efectivo y nota de impuestos a la utilidad
+2020,DerivadosFinancieros,17096141,estado de resultados (miles de pesos; costo financiero en negativo),PetroleosMexicanos_efc 2022.pdf,Estado consolidado de resultados: resultado financiero
+2020,GastoNetoPagadoSP,5995025753,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAC"
+2020,ISR,5370822,causado (ISR causado de las entidades sujetas),PetroleosMexicanos_efc 2022.pdf,Nota de impuesto sobre la renta: ISR causado
+2020,IngresoFinanciero,16742048,estado de resultados (miles de pesos; costo financiero en negativo),PetroleosMexicanos_efc 2022.pdf,Estado consolidado de resultados: resultado financiero
+2020,IngresosPetrolerosGF,198306426,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB2120"
+2020,IngresosPetrolerosSP,605859278,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB21"
+2020,IngresosPresupGF,4088500867,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XNA0101"
+2020,IngresosSectorPublico,5339990465,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB"
+2021,CambiosNeto,-45675050,estado de resultados (miles de pesos; costo financiero en negativo),PetroleosMexicanos_efc2023.pdf,Estado consolidado de resultados: resultado financiero
+2021,CostoFinanciero,-164571647,estado de resultados (miles de pesos; costo financiero en negativo),PetroleosMexicanos_efc2023.pdf,Estado consolidado de resultados: resultado financiero
+2021,DEXPH,1443437,causado,PetroleosMexicanos_efc 2022.pdf,Nota de regimen fiscal: Derecho de Exploracion de Hidrocarburos (Pemex Exploracion y Produccion)
+2021,DEXTH,81982589,causado,PetroleosMexicanos_efc 2022.pdf,Nota de regimen fiscal: Derecho de Extraccion de Hidrocarburos (Pemex Exploracion y Produccion)
+2021,DUC,374433879,causado,PetroleosMexicanos_efc 2022.pdf,Nota de regimen fiscal: Derecho de Utilidad Compartida
+2021,DerechosImpuestosPagados,265883549,pagado (flujo de efectivo),PetroleosMexicanos_efc2023.pdf,Estado de flujo de efectivo y nota de impuestos a la utilidad
+2021,DerivadosFinancieros,-25224243,estado de resultados (miles de pesos; costo financiero en negativo),PetroleosMexicanos_efc2023.pdf,Estado consolidado de resultados: resultado financiero
+2021,GastoNetoPagadoSP,6735819642,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAC"
+2021,ISR,3573731,causado (ISR causado de las entidades sujetas),PetroleosMexicanos_efc2023.pdf,Nota de impuesto sobre la renta: ISR causado
+2021,IngresoFinanciero,28906784,estado de resultados (miles de pesos; costo financiero en negativo),PetroleosMexicanos_efc2023.pdf,Estado consolidado de resultados: resultado financiero
+2021,IngresosPetrolerosGF,364768772,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB2120"
+2021,IngresosPetrolerosSP,1156487018,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB21"
+2021,IngresosPresupGF,4316994419,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XNA0101"
+2021,IngresosSectorPublico,5960944621,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB"
+2022,CambiosNeto,129690090,estado de resultados (miles de pesos; costo financiero en negativo),efd_2024.pdf,Estado consolidado de resultados: resultado financiero
+2022,CostoFinanciero,-159683880,estado de resultados (miles de pesos; costo financiero en negativo),efd_2024.pdf,Estado consolidado de resultados: resultado financiero
+2022,DEXPH,1638913,causado,PetroleosMexicanos_efc2023.pdf,Nota de regimen fiscal: Derecho de Exploracion de Hidrocarburos (Pemex Exploracion y Produccion)
+2022,DEXTH,129801061,causado,PetroleosMexicanos_efc2023.pdf,Nota de regimen fiscal: Derecho de Extraccion de Hidrocarburos (Pemex Exploracion y Produccion)
+2022,DUC,398123710,causado,PetroleosMexicanos_efc2023.pdf,Nota de regimen fiscal: Derecho de Utilidad Compartida
+2022,DerechosImpuestosPagados,431444989,pagado (flujo de efectivo),efd_2024.pdf,Estado de flujo de efectivo y nota de impuestos a la utilidad
+2022,DerivadosFinancieros,-22862951,estado de resultados (miles de pesos; costo financiero en negativo),efd_2024.pdf,Estado consolidado de resultados: resultado financiero
+2022,GastoNetoPagadoSP,7554133258,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAC"
+2022,ISR,5939990,causado (ISR causado de las entidades sujetas),efd_2024.pdf,Nota de impuesto sobre la renta: ISR causado
+2022,IngresoFinanciero,27227965,estado de resultados (miles de pesos; costo financiero en negativo),efd_2024.pdf,Estado consolidado de resultados: resultado financiero
+2022,IngresosPetrolerosGF,640144916,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB2120"
+2022,IngresosPetrolerosSP,1481580752,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB21"
+2022,IngresosPresupGF,4790583012,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XNA0101"
+2022,IngresosSectorPublico,6602829651,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB"
+2023,CambiosNeto,238079042,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2023,CostoFinanciero,-152171381,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2023,DEXPH,1768612,causado,efd_2024.pdf,Nota de regimen fiscal: Derecho de Exploracion de Hidrocarburos (Pemex Exploracion y Produccion)
+2023,DEXTH,65399868,causado,efd_2024.pdf,Nota de regimen fiscal: Derecho de Extraccion de Hidrocarburos (Pemex Exploracion y Produccion)
+2023,DUC,280756794,causado,efd_2024.pdf,Nota de regimen fiscal: Derecho de Utilidad Compartida
+2023,DerechosImpuestosPagados,234982338,pagado (flujo de efectivo),E.F. Consolidados 2025.pdf,Estado de flujo de efectivo y nota de impuestos a la utilidad
+2023,DerivadosFinancieros,672226,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2023,GastoNetoPagadoSP,8121948277,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAC"
+2023,ISR,5134840,causado (ISR causado de las entidades sujetas),efd_2024.pdf,Nota de impuesto sobre la renta: ISR causado
+2023,IngresoFinanciero,18210377,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2023,IngresosPetrolerosGF,342412038,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB2120"
+2023,IngresosPetrolerosSP,1078964174,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB21"
+2023,IngresosPresupGF,5214799173,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XNA0101"
+2023,IngresosSectorPublico,7039359795,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB"
+2024,CambiosNeto,-304452236,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2024,CostoFinanciero,-158901950,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2024,DEXPH,2437425,causado,efd_2024.pdf,Nota de regimen fiscal: Derecho de Exploracion de Hidrocarburos (Pemex Exploracion y Produccion)
+2024,DEXTH,61062729,causado,E.F. Consolidados 2025.pdf,Nota de regimen fiscal: Derecho de Extraccion de Hidrocarburos (Pemex Exploracion y Produccion)
+2024,DUC,188032962,causado,efd_2024.pdf,Nota de regimen fiscal: Derecho de Utilidad Compartida
+2024,DerechosImpuestosPagados,109402970,pagado (flujo de efectivo),E.F. Consolidados 2025.pdf,Estado de flujo de efectivo y nota de impuestos a la utilidad
+2024,DerivadosFinancieros,-27594230,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2024,GastoNetoPagadoSP,9164185573,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAC"
+2024,ISR,1944247,causado (ISR causado de las entidades sujetas),E.F. Consolidados 2025.pdf,Nota de impuesto sobre la renta: ISR causado
+2024,IngresoFinanciero,15669883,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2024,IngresosPetrolerosGF,203942413,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB2120"
+2024,IngresosPetrolerosSP,958914689,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB21"
+2024,IngresosPresupGF,5529293076,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XNA0101"
+2024,IngresosSectorPublico,7492928918,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB"
+2025,CambiosNeto,195182398,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2025,CostoFinanciero,-149980626,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2025,DPB,194573038,causado,E.F. Consolidados 2025.pdf,Nota de regimen fiscal: Derecho Petrolero para el Bienestar (vigente desde 1-ene-2025)
+2025,DerechosImpuestosPagados,179715074,pagado (flujo de efectivo),E.F. Consolidados 2025.pdf,Estado de flujo de efectivo y nota de impuestos a la utilidad
+2025,DerivadosFinancieros,21587903,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2025,GastoNetoPagadoSP,9596555711,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAC"
+2025,ISR,2199983,causado (ISR causado de las entidades sujetas),E.F. Consolidados 2025.pdf,Nota de impuesto sobre la renta: ISR causado
+2025,IngresoFinanciero,11918617,estado de resultados (miles de pesos; costo financiero en negativo),E.F. Consolidados 2025.pdf,Estado consolidado de resultados: resultado financiero
+2025,IngresosPetrolerosGF,239783207,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB2120"
+2025,IngresosPetrolerosSP,1221937832,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB21"
+2025,IngresosPresupGF,6019025644,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XNA0101"
+2025,IngresosSectorPublico,8228666278,flujo anual pagado (suma de 12 meses),Cuenta_Publica_2011_Actual.csv,"SHCP Estadisticas Oportunas de Finanzas Publicas, clave XAB"
+2019,CambiosDeuda,75967395,nota de resultado en cambios (miles de pesos; parte que corresponde a la variacion cambiaria de la deuda),2021_Pemex_EFCD.pdf,Nota de deuda: PEMEX registro una utilidad (perdida) en cambios que incluye principalmente la variacion cambiaria de la deuda
+2020,CambiosDeuda,-122099058,nota de resultado en cambios (miles de pesos; parte que corresponde a la variacion cambiaria de la deuda),PetroleosMexicanos_efc 2022.pdf,Nota de deuda: PEMEX registro una utilidad (perdida) en cambios que incluye principalmente la variacion cambiaria de la deuda
+2021,CambiosDeuda,-40751264,nota de resultado en cambios (miles de pesos; parte que corresponde a la variacion cambiaria de la deuda),PetroleosMexicanos_efc2023.pdf,Nota de deuda: PEMEX registro una utilidad (perdida) en cambios que incluye principalmente la variacion cambiaria de la deuda
+2022,CambiosDeuda,121255142,nota de resultado en cambios (miles de pesos; parte que corresponde a la variacion cambiaria de la deuda),efd_2024.pdf,Nota de deuda: PEMEX registro una utilidad (perdida) en cambios que incluye principalmente la variacion cambiaria de la deuda
+2023,CambiosDeuda,208865338,nota de resultado en cambios (miles de pesos; parte que corresponde a la variacion cambiaria de la deuda),E.F. Consolidados 2025.pdf,Nota de deuda: PEMEX registro una utilidad (perdida) en cambios que incluye principalmente la variacion cambiaria de la deuda
+2024,CambiosDeuda,-261416691,nota de resultado en cambios (miles de pesos; parte que corresponde a la variacion cambiaria de la deuda),E.F. Consolidados 2025.pdf,Nota de deuda: PEMEX registro una utilidad (perdida) en cambios que incluye principalmente la variacion cambiaria de la deuda
+2025,CambiosDeuda,178825721,nota de resultado en cambios (miles de pesos; parte que corresponde a la variacion cambiaria de la deuda),E.F. Consolidados 2025.pdf,Nota de deuda: PEMEX registro una utilidad (perdida) en cambios que incluye principalmente la variacion cambiaria de la deuda

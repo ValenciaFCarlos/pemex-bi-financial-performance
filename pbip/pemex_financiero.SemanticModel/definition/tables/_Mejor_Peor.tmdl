@@ -1,0 +1,30 @@
+/// Filas de la tabla Mejor y peor año de 08 (tabla auxiliar de presentacion).
+table _Mejor_Peor
+	lineageTag: 9e48c3e2-721c-5ecd-b415-c53484af0bc9
+
+	column Indicador
+		dataType: string
+		lineageTag: b185bed4-bd97-5b69-a518-1217beb8541e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Indicador]
+		sortByColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Orden
+		dataType: int64
+		isHidden
+		lineageTag: 2f7a3d1e-2ac9-56fa-b3dc-dd1af0f5fce9
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Orden]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Mejor_Peor = calculated
+		mode: import
+		source = DATATABLE ( "Indicador", STRING, "Orden", INTEGER, { { "Ingresos", 1 }, { "EBITDA", 2 }, { "Margen EBITDA", 3 }, { "Margen neto", 4 }, { "Deuda financiera total", 5 }, { "Deuda / EBITDA", 6 }, { "Cobertura de intereses", 7 }, { "Razón circulante", 8 }, { "Conversión EBITDA a efectivo", 9 }, { "Reinversión", 10 } } )
+
+	annotation PBI_Id = 713fe80d4aaf5f71a9dbf2e1fbbb465d
+

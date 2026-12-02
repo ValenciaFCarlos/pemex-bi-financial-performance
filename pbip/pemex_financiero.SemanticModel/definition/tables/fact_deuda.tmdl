@@ -1,0 +1,89 @@
+/// Deuda de Pemex 2019-2025 por instrumento, moneda, calendario de vencimientos e intereses pagados (notas de Deuda de los dictaminados). La fuente no lista bancos ni acreedores por nombre.
+table fact_deuda
+	lineageTag: 7acf348b-9eda-4648-a232-7659360a33e2
+
+	/// Año.
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 90d41290-ab82-44c5-8d94-4310fa8376a9
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Instrumento, Moneda, Vencimiento, Intereses o Total.
+	column bloque
+		dataType: string
+		isHidden
+		lineageTag: e5b3001b-130f-42c5-aa72-6c47fc2649ce
+		summarizeBy: none
+		sourceColumn: bloque
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Categoría dentro del bloque.
+	column clave
+		dataType: string
+		isHidden
+		lineageTag: 0b0b1f2c-f7cc-4406-a3e3-fdaa327f0b6c
+		summarizeBy: none
+		sourceColumn: clave
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Pesos MXN completos (miles de pesos de la fuente x 1,000 en el paso Escala a pesos).
+	column valor_mxn
+		dataType: int64
+		formatString: #,0
+		lineageTag: 28ffede6-e168-4f9c-af44-10d08471c136
+		summarizeBy: none
+		sourceColumn: valor_mxn
+
+		annotation SummarizationSetBy = Automatic
+
+	/// PDF dictaminado de donde sale la cifra.
+	column documento
+		dataType: string
+		lineageTag: 67755fc4-da14-4f3b-8500-f0c3d0fd51ad
+		summarizeBy: none
+		sourceColumn: documento
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Nota del dictamen.
+	column ubicacion
+		dataType: string
+		lineageTag: a6a9d1c2-d1f9-474b-8bf1-7d8e58d920c6
+		summarizeBy: none
+		sourceColumn: ubicacion
+
+		annotation SummarizationSetBy = Automatic
+
+	/// 31-dic del año (clave hacia Dim_Calendar).
+	column Fecha
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 75657df1-c3d2-453d-873a-fc66059a37d8
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_deuda = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(RutaDatos & "\deuda_acreedores_2019_2025.csv"), [Delimiter = ",", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"anio", Int64.Type}, {"bloque", type text}, {"clave", type text}, {"valor_miles_mxn", Int64.Type}, {"documento", type text}, {"ubicacion", type text}}, "en-US"),
+				    #"Escala a pesos" = Table.RemoveColumns(Table.AddColumn(#"Changed Type", "valor_mxn", each [valor_miles_mxn] * 1000, Int64.Type), {"valor_miles_mxn"}),
+				    #"Added Fecha" = Table.AddColumn(#"Escala a pesos", "Fecha", each #date([anio], 12, 31), type date)
+				in
+				    #"Added Fecha"
+
+	annotation PBI_ResultType = Table
+

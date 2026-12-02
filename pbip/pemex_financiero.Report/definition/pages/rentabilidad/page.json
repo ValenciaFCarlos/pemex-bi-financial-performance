@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "rentabilidad",
+  "displayName": "02 Estado de Resultados",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "pageBinding": {
+    "name": "e21c44f977d488cbe569",
+    "type": "Default",
+    "parameters": []
+  },
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'fondo_final.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "fondo_final7507449527495152.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1F3A'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "ren_anio",
+      "target": "ren_tabla",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ren_anio",
+      "target": "ren_g1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ren_anio",
+      "target": "ren_g2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ren_anio",
+      "target": "ren_g3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ren_anio",
+      "target": "ren_g4",
+      "type": "NoFilter"
+    }
+  ]
+}

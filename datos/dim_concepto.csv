@@ -1,0 +1,30 @@
+Concepto,Nombre,Estado,Tipo,Orden
+Revenue,Ingresos por ventas y servicios,Resultados,Periodo,1
+GrossProfit,Utilidad bruta,Resultados,Periodo,2
+DistributionCosts,"Gastos de distribución, transportación y venta",Resultados,Periodo,3
+AdministrativeExpense,Gastos de administración,Resultados,Periodo,4
+ProfitLossFromOperatingActivities,Rendimiento de operación,Resultados,Periodo,5
+DepreciationAndAmortisationExpense,Depreciación y amortización,Resultados,Periodo,6
+FinanceCosts,Costo financiero,Resultados,Periodo,7
+ProfitLoss,Rendimiento neto,Resultados,Periodo,8
+EBITDA,EBITDA,Resultados,Periodo,9
+CashFlowsFromUsedInOperatingActivities,Flujo de operación,Flujo de efectivo,Periodo,10
+CashFlowsFromUsedInInvestingActivities,Flujo de inversión,Flujo de efectivo,Periodo,11
+CashFlowsFromUsedInFinancingActivities,Flujo de financiamiento,Flujo de efectivo,Periodo,12
+CashAndCashEquivalents,Efectivo y equivalentes,Balance,Saldo,13
+CurrentAssets,Activo circulante,Balance,Saldo,14
+CurrentLiabilities,Pasivo circulante,Balance,Saldo,15
+Equity,Patrimonio,Balance,Saldo,16
+DeudaFinancieraTotal,Deuda financiera total,Balance,Saldo,17
+DeudaCortoPlazo,Deuda de corto plazo,Balance,Saldo,18
+DeudaLargoPlazo,Deuda de largo plazo,Balance,Saldo,19
+AportacionesGF,Aportaciones del Gobierno Federal,Flujo de efectivo,Periodo,20
+PagosPrincipal,Pagos de principal de préstamos,Flujo de efectivo,Periodo,21
+PrestamosObtenidos,Préstamos obtenidos a través de instituciones financieras,Flujo de efectivo,Periodo,22
+VentasMexico,Ventas en México,Resultados,Periodo,23
+VentasExportacion,Ventas de exportación,Resultados,Periodo,24
+IngresosServicios,Ingresos por servicios,Resultados,Periodo,25
+DeterioroPozos,Deterioro (reversa) de activos de larga duración,Resultados,Periodo,26
+CostoVentasDirecto,Costo de ventas (sin deterioro),Resultados,Periodo,27
+OtrosIngresos,Otros ingresos,Resultados,Periodo,28
+OtrosGastos,Otros gastos,Resultados,Periodo,29

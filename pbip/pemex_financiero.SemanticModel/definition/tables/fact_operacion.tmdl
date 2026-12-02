@@ -1,0 +1,128 @@
+/// Estadísticas operativas de Pemex (BDI), una fila por año y concepto. Unidades físicas (mbd), no monetarias; 2026 parcial = PRELIMINAR.
+table fact_operacion
+	lineageTag: 6ab4ded0-8554-4ce0-af5d-b77083ab0872
+
+	/// Año (calendario).
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 31fb5d8b-4cf7-4b4d-9358-17ac7ebdffdc
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clave: ProdPesado, ProdLigero, ProdSuperligero, ProdMarinas, ProdSur, ProdNorte, ProdPEPConSocios, ProdPEPSinSocios, ProdPTRI, ProdPemexTotal.
+	column concepto
+		dataType: string
+		isHidden
+		lineageTag: 0def4961-36c6-4cb1-aebe-c839dafe2570
+		summarizeBy: none
+		sourceColumn: concepto
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Nombre del renglón como lo publica Pemex BDI.
+	column nombre
+		dataType: string
+		lineageTag: 599ff698-aadc-470c-baca-65959ddbed43
+		summarizeBy: none
+		sourceColumn: nombre
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Sangría del renglón en el cuadro (0 = total).
+	column nivel
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 8358dd17-a961-4845-8e9e-254e89ec6cd8
+		summarizeBy: none
+		sourceColumn: nivel
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Valor en la unidad de la columna unidad (pesos y dólares completos tras el paso Escala a unidades).
+	column valor
+		dataType: double
+		formatString: #,0.0
+		lineageTag: dc181a00-4988-4870-925c-d6e5b988e412
+		summarizeBy: none
+		sourceColumn: valor
+
+		annotation SummarizationSetBy = Automatic
+
+	/// si = año parcial PRELIMINAR (2026).
+	column preliminar
+		dataType: string
+		lineageTag: fe27b0b2-a4e8-4d9f-a87d-267af56d1392
+		summarizeBy: none
+		sourceColumn: preliminar
+
+		annotation SummarizationSetBy = Automatic
+
+	/// mbd, MMpcd, Mt, USD/b, MXN o USD.
+	column unidad
+		dataType: string
+		lineageTag: 5f199872-14c1-4d15-bed1-249a36c4fd93
+		summarizeBy: none
+		sourceColumn: unidad
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Multiplicador a unidades completas (1,000,000 para millones de pesos y de dólares).
+	column mult
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d7464600-56c0-4bc3-a165-21894cda5b4d
+		summarizeBy: none
+		sourceColumn: mult
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Pemex, Base de Datos Institucional (BDI), indicador INDI.
+	column fuente
+		dataType: string
+		lineageTag: 7824f4dd-b0c8-4e4b-8c57-f503570f64cc
+		summarizeBy: none
+		sourceColumn: fuente
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Archivo de datos_originales\producción.
+	column archivo
+		dataType: string
+		lineageTag: 0465585c-e844-49bf-85fd-6cfd57fd322d
+		summarizeBy: none
+		sourceColumn: archivo
+
+		annotation SummarizationSetBy = Automatic
+
+	/// 31-dic del año (clave hacia Dim_Calendar).
+	column Fecha
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 6b570aaf-2aa5-490c-a848-b1ff06558f8c
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_operacion = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(RutaDatos & "\operacion_anual_2019_2026.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"anio", Int64.Type}, {"concepto", type text}, {"nombre", type text}, {"nivel", Int64.Type}, {"valor", type number}, {"preliminar", type text}, {"unidad", type text}, {"mult", Int64.Type}, {"fuente", type text}, {"archivo", type text}}, "en-US"),
+				    #"Escala a unidades" = Table.RenameColumns(Table.RemoveColumns(Table.AddColumn(#"Changed Type", "valor_u", each [valor] * [mult], type number), {"valor"}), {{"valor_u", "valor"}}),
+				    #"Added Fecha" = Table.AddColumn(#"Escala a unidades", "Fecha", each #date([anio], 12, 31), type date)
+				in
+				    #"Added Fecha"
+
+	annotation PBI_ResultType = Table
+

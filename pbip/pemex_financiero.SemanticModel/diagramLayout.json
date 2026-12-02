@@ -1,0 +1,269 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 739.36206696965928,
+            "y": 228.7875788721484
+          },
+          "nodeIndex": "_Medidas",
+          "nodeLineageTag": "22091665-58d5-58c4-9025-211c29740a5e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 1023.3620669696593,
+            "y": 314.7875788721484
+          },
+          "nodeIndex": "_Indicadores_Clave",
+          "nodeLineageTag": "0d146558-1359-5a6a-bbb8-7acee16dba33",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 1307.3620669696593,
+            "y": 314.7875788721484
+          },
+          "nodeIndex": "_Pasos_Cascada",
+          "nodeLineageTag": "3939b03e-cf40-5e57-a9ff-feca347bdf44",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 218.61062868993508,
+            "y": -50
+          },
+          "nodeIndex": "Dim_Calendar",
+          "nodeLineageTag": "475fcf7d-ec77-5d48-b860-c93fcd40eb1f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 345.85441241586886,
+            "y": 507.5751577442968
+          },
+          "nodeIndex": "dim_concepto",
+          "nodeLineageTag": "667c1060-1956-50ca-84fc-1792157de348",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 505.36206696965928,
+            "y": 206.65977336758351
+          },
+          "nodeIndex": "fact_anual",
+          "nodeLineageTag": "547b7dad-12cb-56fe-99d6-2454d2d1a4a1",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 303.65419570389395
+          },
+          "nodeIndex": "fact_trimestral",
+          "nodeLineageTag": "7352b59e-d3a9-535f-9f6d-ee8e62e8df14",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1541.3620669696593,
+            "y": 314.7875788721484
+          },
+          "nodeIndex": "_Mejor_Peor",
+          "nodeLineageTag": "9e48c3e2-721c-5ecd-b415-c53484af0bc9",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 1775.3620669696593,
+            "y": 314.7875788721484
+          },
+          "nodeIndex": "_Estructura_Costos",
+          "nodeLineageTag": "e08df055-6438-56a0-b22d-0695528cf603",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 2009.3620669696593,
+            "y": 314.7875788721484
+          },
+          "nodeIndex": "_Pasos_EBITDA",
+          "nodeLineageTag": "e9df6e9e-251e-5115-9499-4956a55c4cdf",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 2243.3620669696593,
+            "y": 266.7875788721484
+          },
+          "nodeIndex": "Aportación adicional 2025",
+          "nodeLineageTag": "07622e4b-6fb7-47ec-94fa-d9981bec4216",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2477.3620669696593,
+            "y": 278.7875788721484
+          },
+          "nodeIndex": "Año simulación",
+          "nodeLineageTag": "91426844-b9ec-4083-8974-107214fddab4",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2711.3620669696593,
+            "y": 278.7875788721484
+          },
+          "nodeIndex": "TT_Anios",
+          "nodeLineageTag": "18d9383f-c1ca-4582-a86b-fe183535e5c5",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2995.3620669696593,
+            "y": 302.7875788721484
+          },
+          "nodeIndex": "TT_Detalle",
+          "nodeLineageTag": "65772a35-6546-474b-bd69-1be1904e3f72",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3229.3620669696593,
+            "y": 314.7875788721484
+          },
+          "nodeIndex": "TT_Segmento",
+          "nodeLineageTag": "faf5126b-3663-4474-9ff9-5ddb2cf942a4",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3697.3620669696593,
+            "y": 254.7875788721484
+          },
+          "nodeIndex": "fact_renta",
+          "nodeLineageTag": "ddadb6a8-c4aa-4913-8a8f-e01bc0121615",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3931.3620669696593,
+            "y": 228.7875788721484
+          },
+          "nodeIndex": "fact_operacion",
+          "nodeLineageTag": "6ab4ded0-8554-4ce0-af5d-b77083ab0872",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4165.3620669696593,
+            "y": 254.7875788721484
+          },
+          "nodeIndex": "fact_deuda",
+          "nodeLineageTag": "7acf348b-9eda-4648-a232-7659360a33e2",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4399.3620669696593,
+            "y": 278.7875788721484
+          },
+          "nodeIndex": "TT_Def",
+          "nodeLineageTag": "0a57b29d-d572-4350-84c7-2b9c1d3f6656",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

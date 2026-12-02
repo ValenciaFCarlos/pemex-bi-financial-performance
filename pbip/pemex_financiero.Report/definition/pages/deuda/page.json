@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "deuda",
+  "displayName": "06 Deuda y Financiamiento",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'fondo_final.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "fondo_final5051049162602032.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1F3A'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "deu_anio",
+      "target": "deu_g1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "deu_anio",
+      "target": "deu_g2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "deu_anio",
+      "target": "deu_g3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "deu_anio",
+      "target": "deu_g4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "deu_anio",
+      "target": "deu_g5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "deu_anio",
+      "target": "deu_t1",
+      "type": "NoFilter"
+    }
+  ]
+}

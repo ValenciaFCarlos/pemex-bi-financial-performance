@@ -1,0 +1,37 @@
+/// Detalle de ingresos y costos por paso de la cascada (tooltip de la página 02). Tabla desconectada.
+table TT_Detalle
+	lineageTag: 65772a35-6546-474b-bd69-1be1904e3f72
+
+	column Paso
+		dataType: string
+		lineageTag: 63f4517f-3410-4ba3-8b41-c16d9ede0e03
+		summarizeBy: none
+		sourceColumn: [Paso]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Concepto
+		dataType: string
+		lineageTag: c38ebe56-36c7-47a1-8efe-acde01f0a7de
+		summarizeBy: none
+		sourceColumn: [Concepto]
+		sortByColumn: Orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d03b7056-4756-411d-912b-8e65fb7ac1fd
+		summarizeBy: none
+		sourceColumn: [Orden]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition TT_Detalle = calculated
+		mode: import
+		source = DATATABLE ( "Paso", STRING, "Concepto", STRING, "Orden", INTEGER, { { "Ingresos", "Ventas en México", 1 }, { "Ingresos", "Ventas de exportación", 2 }, { "Ingresos", "Ingresos por servicios", 3 }, { "Costo y deterioro", "Costo de ventas (sin deterioro)", 4 }, { "Costo y deterioro", "Deterioro (reversa) de activos", 5 }, { "Otros oper. (neto)", "Otros ingresos", 6 }, { "Otros oper. (neto)", "Otros gastos", 7 }, { "Costo financiero", "Costo financiero", 8 }, { "Costo financiero", "Ingreso financiero", 9 }, { "Costo financiero", "Instr. derivados", 10 }, { "Pérdida cambiaria", "Variación cambiaria de la deuda", 11 }, { "Pérdida cambiaria", "Otros cambios (neto)", 18 }, { "Derechos y otros (neto)", "DUC", 12 }, { "Derechos y otros (neto)", "DEXTH", 13 }, { "Derechos y otros (neto)", "DEXPH", 14 }, { "Derechos y otros (neto)", "DPB", 15 }, { "Derechos y otros (neto)", "ISR (causado)", 16 }, { "Derechos y otros (neto)", "Otros y diferencia", 17 } } )
+
+	annotation PBI_Id = e023fc7ae14a4f6dbc50bd071edd671a
+

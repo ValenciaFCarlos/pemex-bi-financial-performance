@@ -1,0 +1,28 @@
+relationship 70279bd6-d2cf-5c99-ad6d-537befe5e45a
+	fromColumn: fact_anual.Fecha
+	toColumn: Dim_Calendar.Fecha
+
+relationship ca614249-6da1-5ed3-a13e-b153f7005c62
+	fromColumn: fact_trimestral.Fecha
+	toColumn: Dim_Calendar.Fecha
+
+relationship 53641fb8-e681-5c0a-9460-711dc0290e6a
+	fromColumn: fact_anual.concepto
+	toColumn: dim_concepto.Concepto
+
+relationship b311ce7c-cb5c-5028-8733-0bffc7fe3e3a
+	fromColumn: fact_trimestral.concepto
+	toColumn: dim_concepto.Concepto
+
+relationship 237124e3-6ecd-4e03-8b59-64c7525a0852
+	fromColumn: fact_renta.Fecha
+	toColumn: Dim_Calendar.Fecha
+
+relationship d4b75062-2651-481d-b749-b7684a8e9ab6
+	fromColumn: fact_operacion.Fecha
+	toColumn: Dim_Calendar.Fecha
+
+relationship 696c325b-d2f3-45b0-bb0d-2055a0fbcddc
+	fromColumn: fact_deuda.Fecha
+	toColumn: Dim_Calendar.Fecha
+
