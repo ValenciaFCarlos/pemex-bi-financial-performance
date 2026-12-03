@@ -49,7 +49,7 @@ El PBIP no incluye `cache.abf`, así que la primera vez el modelo se abre vacío
 
 ## Vista previa
 
-Haz clic en una imagen para verla completa. Año seleccionado: 2024.
+Haz clic en una imagen para verla completa. Año seleccionado: 2025.
 
 | | | |
 |---|---|---|
