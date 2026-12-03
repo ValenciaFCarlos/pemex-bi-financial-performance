@@ -190,6 +190,8 @@ El logotipo e imágenes de Pemex en la portada: uso por verificar.
 
 ## Sobre el autor
 
+**BI DevOps**
+
 **Valencia F. Carlos**
 
 - LinkedIn: https://www.linkedin.com/in/valencia-f-carlos-77a1b213b/
