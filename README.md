@@ -59,6 +59,8 @@ Haz clic en una imagen para verla completa. Año seleccionado: 2024.
 | [![09 Preliminar 2026](imagenes/09_preliminar_2026.png)](imagenes/09_preliminar_2026.png) | [![10 Aportaciones Federales](imagenes/10_aportaciones.png)](imagenes/10_aportaciones.png) | [![Notas y fuentes](imagenes/11_notas.png)](imagenes/11_notas.png) |
 | 09 Preliminar 2026 | 10 Aportaciones Federales | Notas y fuentes |
 
+[Ver el reporte en PDF](docs/pemex_financiero.pdf)
+
 ## Retos de los datos y decisiones analíticas
 
 - **Estándar de escalas.** Los hechos están en pesos completos; las medidas muestran mmdp (miles de millones de pesos) o billones (millones de millones), con una sola convención en todo el reporte.
