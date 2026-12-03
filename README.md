@@ -2,6 +2,9 @@
 
 **Desempeño financiero de Pemex 2019-2025 y preliminar 2026: proyecto de análisis de punta a punta en Power BI**
 
+<img width="1416" height="806" alt="image" src="https://github.com/user-attachments/assets/c78d9f0f-efaa-401d-81ed-8ccda55ac09f" />
+
+
 > Proyecto independiente con información pública. No afiliado a Petróleos Mexicanos.
 
 ## Visión general
