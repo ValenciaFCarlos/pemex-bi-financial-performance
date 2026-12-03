@@ -1,5 +1,7 @@
 # Pemex BI · Financial Performance
 
+🇲🇽 Español · 🇬🇧 [Read in English](README.en.md)
+
 **Desempeño financiero de Pemex 2019-2025 y preliminar 2026: proyecto de análisis de punta a punta en Power BI**
 
 <img width="1416" height="806" alt="image" src="https://github.com/user-attachments/assets/c78d9f0f-efaa-401d-81ed-8ccda55ac09f" />
@@ -70,7 +72,7 @@ Haz clic en una imagen para verla completa. Año seleccionado: 2025.
 - **Gana el más reciente.** Si un año aparece en dos reportes de Pemex, se usa el más reciente. Así, 2019 sale reexpresado del dictamen más nuevo que lo trae.
 - **Causado vs. pagado.** Los derechos e impuestos se muestran como *causados* (notas del dictamen) y como *pagados* (renglón del flujo de efectivo); no son lo mismo y el reporte no los mezcla.
 - **Pérdida cambiaria separada.** La pérdida por tipo de cambio se muestra como un paso propio de la cascada del resultado neto, separada del costo financiero.
-- **DPB como costo desde 2025.** El Derecho Petrolero para el Bienestar, vigente desde 2025, se trata como derecho a cargo de Pemex y no como aportación de capital del Gobierno Federal.
+- **DPB como costo desde 2025.** El Derecho Petrolero para el Bienestar, vigente desde 2025, se trata como derecho a cargo de Pemex y no como aportación de capital del Gobierno Federal. Desde 2025 Pemex lo registra como costo o gasto, por lo que la barra «Derechos y otros» de 2025 no es directamente comparable con años anteriores.
 - **Recarga de datos y `cache.abf`.** Si al actualizar los conteos de filas no cambian, el modelo está sirviendo una caché vieja: cierra Desktop, borra `cache.abf` (carpeta `.pbi` del modelo) y vuelve a abrir y actualizar. Este repositorio no incluye ese archivo.
 
 ## Hallazgos
@@ -180,13 +182,13 @@ erDiagram
 
 | Fuente | Qué aporta | Licencia / uso |
 |---|---|---|
-| SEC: Form 20-F FY2025 y XBRL (companyfacts), CIK 932782 | Ingresos, resultados, balance, flujos y deuda 2019-2025 | Información pública de la SEC; términos de uso por verificar |
-| pemex.com: anexos dictaminados (4T20D, 4T21D, 4T23D, 4T25D) y trimestrales (1T26, 2T26, 3T26) | EBITDA, gastos de distribución, aportaciones, pagos y préstamos, segmentos, cifras preliminares 2026 | Por verificar |
-| pemex.com: estados financieros consolidados dictaminados 2019-2025 (PDF) | Deuda por instrumento, moneda y vencimiento; derechos e impuestos (DUC, DEXTH, DEXPH, ISR, DPB); resultado financiero | Por verificar |
+| SEC: Form 20-F FY2025 y XBRL (companyfacts), CIK 932782 | Ingresos, resultados, balance, flujos y deuda 2019-2025 | Información pública |
+| pemex.com: anexos dictaminados (4T20D, 4T21D, 4T23D, 4T25D) y trimestrales (1T26, 2T26, 3T26) | EBITDA, gastos de distribución, aportaciones, pagos y préstamos, segmentos, cifras preliminares 2026 | Información pública |
+| pemex.com: estados financieros consolidados dictaminados 2019-2025 (PDF) | Deuda por instrumento, moneda y vencimiento; derechos e impuestos (DUC, DEXTH, DEXPH, ISR, DPB); resultado financiero | Información pública |
 | SHCP, Estadísticas Oportunas de Finanzas Públicas | Ingresos del sector público presupuestario, ingresos petroleros y gasto neto pagado | Libre Uso MX |
-| Pemex, Base de Datos Institucional (BDI) | Producción, ventas, exportación e importación | Por verificar |
+| Pemex, Base de Datos Institucional (BDI) | Producción, ventas, exportación e importación | Información pública |
 
-El logotipo e imágenes de Pemex en la portada: uso por verificar.
+El logotipo de Pemex se usa solo para identificar a la empresa analizada; es propiedad de Petróleos Mexicanos.
 
 ## Sobre el autor
 
