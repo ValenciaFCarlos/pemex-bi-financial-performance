@@ -43,4 +43,4 @@ mmdp = miles de millones de pesos. Billones = millones de millones de pesos. Vec
 ## 7. Qué no hace el reporte
 No define umbrales «sanos» ni semáforos de riesgo, no proyecta 2026 completo ni recomienda inversiones. Las cifras de 2026 son acumuladas a septiembre y preliminares.
 
-Contacto: [CORREO] · [LINKEDIN]
+Contacto: valencia0191@gmail.com · https://www.linkedin.com/in/valencia-f-carlos-77a1b213b/

@@ -262,8 +262,114 @@
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
       "tablesLocked": false
+    },
+    {
+      "ordinal": 1,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 198.06647431502364,
+            "y": 299.3950325434775
+          },
+          "nodeIndex": "fact_anual",
+          "nodeLineageTag": "547b7dad-12cb-56fe-99d6-2454d2d1a4a1",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 46.469519636116729
+          },
+          "nodeIndex": "dim_concepto",
+          "nodeLineageTag": "667c1060-1956-50ca-84fc-1792157de348",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 373.01912114475022,
+            "y": -50
+          },
+          "nodeIndex": "fact_trimestral",
+          "nodeLineageTag": "7352b59e-d3a9-535f-9f6d-ee8e62e8df14",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 384.66646323609041,
+            "y": 652.412592888805
+          },
+          "nodeIndex": "fact_renta",
+          "nodeLineageTag": "ddadb6a8-c4aa-4913-8a8f-e01bc0121615",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 933.3741134193682,
+            "y": 82.228565219470056
+          },
+          "nodeIndex": "fact_operacion",
+          "nodeLineageTag": "6ab4ded0-8554-4ce0-af5d-b77083ab0872",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 933.38217710485492,
+            "y": 488.02544292379355
+          },
+          "nodeIndex": "fact_deuda",
+          "nodeLineageTag": "7acf348b-9eda-4648-a232-7659360a33e2",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 646.32907705662819,
+            "y": 299.69015560672949
+          },
+          "nodeIndex": "Dim_Calendar",
+          "nodeLineageTag": "475fcf7d-ec77-5d48-b860-c93fcd40eb1f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Modelo principal",
+      "zoomValue": 77.017355416038839,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
     }
   ],
-  "selectedDiagram": "Todas las tablas",
+  "selectedDiagram": "Modelo principal",
   "defaultDiagram": "Todas las tablas"
 }

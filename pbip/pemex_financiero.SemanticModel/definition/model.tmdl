@@ -12,7 +12,6 @@ annotation PBI_ProTooling = ["DevMode","MCP-PBIModeling"]
 
 annotation PBI_QueryOrder = ["RutaDatos","fact_anual","fact_trimestral","dim_concepto","fact_renta","fact_operacion","fact_deuda"]
 
-ref expression RutaDatos
 ref table _Medidas
 ref table fact_anual
 ref table fact_trimestral

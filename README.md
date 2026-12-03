@@ -30,7 +30,7 @@ Este análisis es exclusivamente financiero: evalúa si Pemex genera, con su pro
 
 ## Descarga
 
-- **PBIX**: en la sección [Releases](../../releases) del repositorio.
+- **PBIX**: [`pemex_financiero.pbix`](pemex_financiero.pbix) en la raíz del repositorio y adjunto en la sección [Releases](../../releases).
 - **PBIP** (proyecto con el modelo en TMDL y el reporte en PBIR): carpeta [`pbip/`](pbip/). Ábrelo con `pbip/pemex_financiero.pbip` en Power BI Desktop.
 
 ### Cómo apuntar el PBIP a tus datos
@@ -185,9 +185,9 @@ El logotipo e imágenes de Pemex en la portada: uso por verificar.
 
 ## Sobre el autor
 
-**[NOMBRE]**
+**Valencia F. Carlos**
 
-- LinkedIn: [LINKEDIN]
-- Correo: [CORREO]
+- LinkedIn: https://www.linkedin.com/in/valencia-f-carlos-77a1b213b/
+- Correo: valencia0191@gmail.com
 
 *Proyecto independiente con información pública. No afiliado a Petróleos Mexicanos.*
